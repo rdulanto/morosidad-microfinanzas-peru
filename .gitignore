@@ -5,3 +5,6 @@ __pycache__/
 .env.*
 .streamlit/secrets.toml
 .ipynb_checkpoints/
+
+# XLS originales de la SBS; se regeneran con src/sbs.py
+data/raw/sbs/
