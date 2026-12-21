@@ -35,7 +35,19 @@ URL: `https://intranet2.sbs.gob.pe/estadistica/financiera/{año}/{Mes}/{cuadro}-
 
 Las cajas municipales bajaron en 2020 por las reprogramaciones (la morosidad contable no refleja todo el deterioro), mientras que las financieras saltaron a 10.8%. Esa diferencia en el momento del golpe es material para el diseño.
 
-## Decisiones para la etapa de diseño
+## Decisiones de Ricardo (21/12/2026)
 
-1. Excluir o no a las entidades en liquidación o absorbidas (Sipán, Raíz, Sullana, Credinka, TFC, Amérika).
-2. Usar la morosidad simple o una medida que sume la cartera refinanciada (cartera de alto riesgo), porque las reprogramaciones de 2020-2021 ocultan parte del deterioro.
+1. **Sí:** la muestra principal excluye a las entidades que salen del mercado antes de octubre de 2026 (liquidadas, absorbidas o convertidas en banco). Quedan 20 entidades: 10 cajas municipales, 4 cajas rurales y 6 financieras. Las 12 que salen se usan en una prueba de sensibilidad. Campo `sale_del_mercado`.
+2. **Sí:** además de la morosidad se usa la **cartera de alto riesgo** = (vencidos + judicial + refinanciados y reestructurados) / créditos directos. Campo `alto_riesgo`.
+
+Muestra principal, agregado por tipo:
+
+| Mes | CM morosidad | CM alto riesgo | CR morosidad | CR alto riesgo | Fin. morosidad | Fin. alto riesgo |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dic 2019 | 5.6% | 7.0% | 13.0% | 14.3% | 4.3% | 5.7% |
+| Dic 2020 | 4.3% | 6.1% | 11.3% | 14.4% | 5.9% | 7.6% |
+| Dic 2021 | 4.3% | 6.3% | 8.0% | 12.8% | 5.4% | 7.8% |
+| Dic 2023 | 5.0% | 7.5% | 6.2% | 9.7% | 6.2% | 8.4% |
+| Oct 2026 | 5.0% | 6.4% | 5.9% | 8.7% | 4.6% | 5.8% |
+
+Las cajas rurales de la muestra principal son solo 4, así que sus cifras agregadas dependen mucho de una o dos entidades (Los Andes e Incasur).

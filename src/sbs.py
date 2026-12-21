@@ -6,7 +6,7 @@ URL: https://intranet2.sbs.gob.pe/estadistica/financiera/{año}/{Mes}/{cuadro}-{
 Los XLS se guardan en data/raw/sbs/ (no se versionan); el panel en data/panel_sbs.csv.
 
 Morosidad = (vencidos + en cobranza judicial) / créditos directos totales, la definición de la SBS
-(cartera atrasada). Uso:  python src/sbs.py [año_inicio]
+(cartera atrasada). Alto riesgo = (atrasada + refinanciados y reestructurados) / créditos directos totales. Uso:  python src/sbs.py [año_inicio]
 """
 from __future__ import annotations
 
@@ -62,7 +62,11 @@ def leer(ruta: Path) -> pd.DataFrame:
     fila_h = next(i for i in range(min(15, len(d))) if _texto(d.iat[i, 0]).startswith("empresa"))
     cab = [_texto(" ".join(str(x) for x in d.iloc[fila_h:fila_h + 2, j] if isinstance(x, str))) for j in range(d.shape[1])]
     col = {}
+    refin = [j for j, t in enumerate(cab) if ("refinanc" in t or "reestruct" in t) and "judicial" not in t
+             and "vencid" not in t and j > 0]
     for j, t in enumerate(cab):
+        if j in refin:
+            continue
         if "vencid" in t and "vencidos" not in col:
             col["vencidos"] = j
         elif "judicial" in t and "judicial" not in col:
@@ -82,6 +86,7 @@ def leer(ruta: Path) -> pd.DataFrame:
             continue
         try:
             v = {k: float(d.iat[i, j]) for k, j in col.items()}
+            v["refinanciados"] = sum(float(d.iat[i, j]) for j in refin if pd.notna(d.iat[i, j]))
         except (TypeError, ValueError):
             continue
         filas.append({"entidad": " ".join(nombre.split()), **v})
@@ -102,12 +107,20 @@ def panel(desde: int = 2018, hasta: int = 2026) -> pd.DataFrame:
     p["entidad"] = p["entidad"].str.replace(r"\*+$", "", regex=True).str.strip().replace(NOMBRES)
     p = p[p["total"] > 0].sort_values(["tipo", "entidad", "fecha"]).reset_index(drop=True)
     p["morosidad"] = (p["vencidos"] + p["judicial"]) / p["total"]
+    # Cartera de alto riesgo (SBS): atrasada + refinanciada y reestructurada. Capta el deterioro que las
+    # reprogramaciones de 2020-2021 sacaron de la morosidad contable (decisión de Ricardo, 21/12/2026).
+    p["alto_riesgo"] = (p["vencidos"] + p["judicial"] + p["refinanciados"]) / p["total"]
+    # Entidades que salen del mercado (liquidadas, absorbidas o convertidas) antes del último mes: la muestra
+    # principal las excluye (decisión de Ricardo, 21/12/2026); quedan en el archivo para la sensibilidad.
+    ultimo = p.groupby("entidad")["fecha"].transform("max")
+    p["sale_del_mercado"] = ultimo < p["fecha"].max()
     # Errores de publicación: un mes en que la cartera total cae a menos de la mitad de la de sus vecinos
     # (p. ej., Proempresa en junio de 2019 aparece con vigentes en cero). Se marca y no se usa.
     vecinos = p.groupby("entidad")["total"].transform(lambda s: s.rolling(5, center=True, min_periods=3).median())
     p["dato_sospechoso"] = p["total"] < 0.5 * vecinos
-    p.loc[p["dato_sospechoso"], "morosidad"] = float("nan")
-    return p[["fecha", "tipo", "entidad", "vencidos", "judicial", "total", "morosidad", "dato_sospechoso"]]
+    p.loc[p["dato_sospechoso"], ["morosidad", "alto_riesgo"]] = float("nan")
+    return p[["fecha", "tipo", "entidad", "vencidos", "judicial", "refinanciados", "total", "morosidad",
+              "alto_riesgo", "sale_del_mercado", "dato_sospechoso"]]
 
 
 if __name__ == "__main__":
