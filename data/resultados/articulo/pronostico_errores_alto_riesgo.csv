@@ -1,0 +1,2041 @@
+entidad,tipo,origen,modelo,mae_pp
+CMAC Arequipa,Caja municipal,2023-01-01,ingenuo,0.4081742965144854
+CMAC Arequipa,Caja municipal,2023-01-01,arima,0.41654626402547335
+CMAC Arequipa,Caja municipal,2023-01-01,suavizado,0.4664042574406344
+CMAC Arequipa,Caja municipal,2023-02-01,ingenuo,0.2836639900327363
+CMAC Arequipa,Caja municipal,2023-02-01,arima,0.20115275866430485
+CMAC Arequipa,Caja municipal,2023-02-01,suavizado,0.20552021181149582
+CMAC Arequipa,Caja municipal,2023-03-01,ingenuo,0.21510710596998614
+CMAC Arequipa,Caja municipal,2023-03-01,arima,0.16141297872511284
+CMAC Arequipa,Caja municipal,2023-03-01,suavizado,0.08958429209155112
+CMAC Arequipa,Caja municipal,2023-04-01,ingenuo,0.19236966905252428
+CMAC Arequipa,Caja municipal,2023-04-01,arima,0.1711132484745644
+CMAC Arequipa,Caja municipal,2023-04-01,suavizado,0.09170535925208112
+CMAC Arequipa,Caja municipal,2023-05-01,ingenuo,0.18604577935372144
+CMAC Arequipa,Caja municipal,2023-05-01,arima,0.1748684199562498
+CMAC Arequipa,Caja municipal,2023-05-01,suavizado,0.14611508511939256
+CMAC Arequipa,Caja municipal,2023-06-01,ingenuo,0.25765034233016815
+CMAC Arequipa,Caja municipal,2023-06-01,arima,0.25502460646424
+CMAC Arequipa,Caja municipal,2023-06-01,suavizado,0.253058772318854
+CMAC Arequipa,Caja municipal,2023-07-01,ingenuo,0.3682826937217915
+CMAC Arequipa,Caja municipal,2023-07-01,arima,0.38977383030039786
+CMAC Arequipa,Caja municipal,2023-07-01,suavizado,0.43587168813848276
+CMAC Arequipa,Caja municipal,2023-08-01,ingenuo,0.5846462679316464
+CMAC Arequipa,Caja municipal,2023-08-01,arima,0.6452025681865847
+CMAC Arequipa,Caja municipal,2023-08-01,suavizado,0.7323652784035056
+CMAC Arequipa,Caja municipal,2023-09-01,ingenuo,0.796384066802745
+CMAC Arequipa,Caja municipal,2023-09-01,arima,0.7969069527251502
+CMAC Arequipa,Caja municipal,2023-09-01,suavizado,0.8805936754314838
+CMAC Arequipa,Caja municipal,2023-10-01,ingenuo,0.829060616018123
+CMAC Arequipa,Caja municipal,2023-10-01,arima,0.7638814896707808
+CMAC Arequipa,Caja municipal,2023-10-01,suavizado,0.7878539154702214
+CMAC Arequipa,Caja municipal,2023-11-01,ingenuo,0.6336098508026105
+CMAC Arequipa,Caja municipal,2023-11-01,arima,0.47236888997034443
+CMAC Arequipa,Caja municipal,2023-11-01,suavizado,0.36815302940971223
+CMAC Arequipa,Caja municipal,2023-12-01,ingenuo,0.4867719509864375
+CMAC Arequipa,Caja municipal,2023-12-01,arima,0.34910184522352655
+CMAC Arequipa,Caja municipal,2023-12-01,suavizado,0.13280265149039097
+CMAC Arequipa,Caja municipal,2024-01-01,ingenuo,0.3661706860437066
+CMAC Arequipa,Caja municipal,2024-01-01,arima,0.26677716930531875
+CMAC Arequipa,Caja municipal,2024-01-01,suavizado,0.08218463329825691
+CMAC Arequipa,Caja municipal,2024-02-01,ingenuo,0.5371278414165718
+CMAC Arequipa,Caja municipal,2024-02-01,arima,0.5528564604459433
+CMAC Arequipa,Caja municipal,2024-02-01,suavizado,0.37523379713943045
+CMAC Arequipa,Caja municipal,2024-03-01,ingenuo,0.38642981436676765
+CMAC Arequipa,Caja municipal,2024-03-01,arima,0.27624478991803825
+CMAC Arequipa,Caja municipal,2024-03-01,suavizado,0.13641750033039365
+CMAC Arequipa,Caja municipal,2024-04-01,ingenuo,0.43508291005204275
+CMAC Arequipa,Caja municipal,2024-04-01,arima,0.41735326530231376
+CMAC Arequipa,Caja municipal,2024-04-01,suavizado,0.26947624658483554
+CMAC Arequipa,Caja municipal,2024-05-01,ingenuo,0.3200148403584692
+CMAC Arequipa,Caja municipal,2024-05-01,arima,0.22798410800710597
+CMAC Arequipa,Caja municipal,2024-05-01,suavizado,0.09870940458241062
+CMAC Arequipa,Caja municipal,2024-06-01,ingenuo,0.24052025441115799
+CMAC Arequipa,Caja municipal,2024-06-01,arima,0.2121397092913432
+CMAC Arequipa,Caja municipal,2024-06-01,suavizado,0.14799370657104838
+CMAC Arequipa,Caja municipal,2024-07-01,ingenuo,0.1563552519832069
+CMAC Arequipa,Caja municipal,2024-07-01,arima,0.13657304846928486
+CMAC Arequipa,Caja municipal,2024-07-01,suavizado,0.18909211272421386
+CMAC Arequipa,Caja municipal,2024-08-01,ingenuo,0.14709331278241353
+CMAC Arequipa,Caja municipal,2024-08-01,arima,0.23888461975371023
+CMAC Arequipa,Caja municipal,2024-08-01,suavizado,0.38305732149828015
+CMAC Arequipa,Caja municipal,2024-09-01,ingenuo,0.1871791955354647
+CMAC Arequipa,Caja municipal,2024-09-01,arima,0.18704855297926373
+CMAC Arequipa,Caja municipal,2024-09-01,suavizado,0.30435877782860415
+CMAC Arequipa,Caja municipal,2024-10-01,ingenuo,0.1752668171079105
+CMAC Arequipa,Caja municipal,2024-10-01,arima,0.14882582765416932
+CMAC Arequipa,Caja municipal,2024-10-01,suavizado,0.1670590087281131
+CMAC Arequipa,Caja municipal,2024-11-01,ingenuo,0.3268127057566976
+CMAC Arequipa,Caja municipal,2024-11-01,arima,0.3803383887819927
+CMAC Arequipa,Caja municipal,2024-11-01,suavizado,0.40009027754491644
+CMAC Arequipa,Caja municipal,2024-12-01,ingenuo,0.14769939848938662
+CMAC Arequipa,Caja municipal,2024-12-01,arima,0.23603920709720327
+CMAC Arequipa,Caja municipal,2024-12-01,suavizado,0.2834307172527761
+CMAC Arequipa,Caja municipal,2025-01-01,ingenuo,0.21474424908849668
+CMAC Arequipa,Caja municipal,2025-01-01,arima,0.24649650089581362
+CMAC Arequipa,Caja municipal,2025-01-01,suavizado,0.19162054702702935
+CMAC Arequipa,Caja municipal,2025-02-01,ingenuo,0.428179459693151
+CMAC Arequipa,Caja municipal,2025-02-01,arima,0.4879998650792392
+CMAC Arequipa,Caja municipal,2025-02-01,suavizado,0.4964405642392789
+CMAC Arequipa,Caja municipal,2025-03-01,ingenuo,0.3993625415141924
+CMAC Arequipa,Caja municipal,2025-03-01,arima,0.3501366733126348
+CMAC Arequipa,Caja municipal,2025-03-01,suavizado,0.36336890337024164
+CMAC Arequipa,Caja municipal,2025-04-01,ingenuo,0.3042535025833241
+CMAC Arequipa,Caja municipal,2025-04-01,arima,0.23586133955995336
+CMAC Arequipa,Caja municipal,2025-04-01,suavizado,0.18261179889224
+CMAC Arequipa,Caja municipal,2025-05-01,ingenuo,0.3632916600977147
+CMAC Arequipa,Caja municipal,2025-05-01,arima,0.33997946015217684
+CMAC Arequipa,Caja municipal,2025-05-01,suavizado,0.2598320944002337
+CMAC Arequipa,Caja municipal,2025-06-01,ingenuo,0.33737141829978085
+CMAC Arequipa,Caja municipal,2025-06-01,arima,0.27645588022935746
+CMAC Arequipa,Caja municipal,2025-06-01,suavizado,0.19073454732161274
+CMAC Arequipa,Caja municipal,2025-07-01,ingenuo,0.42626961840226896
+CMAC Arequipa,Caja municipal,2025-07-01,arima,0.4100960566427396
+CMAC Arequipa,Caja municipal,2025-07-01,suavizado,0.316265046009788
+CMAC Arequipa,Caja municipal,2025-08-01,ingenuo,0.34831860070346493
+CMAC Arequipa,Caja municipal,2025-08-01,arima,0.3123929185500427
+CMAC Arequipa,Caja municipal,2025-08-01,suavizado,0.2334122679452816
+CMAC Arequipa,Caja municipal,2025-09-01,ingenuo,0.4918092736453734
+CMAC Arequipa,Caja municipal,2025-09-01,arima,0.5037802469875198
+CMAC Arequipa,Caja municipal,2025-09-01,suavizado,0.4118101072763656
+CMAC Arequipa,Caja municipal,2025-10-01,ingenuo,0.5991055053210851
+CMAC Arequipa,Caja municipal,2025-10-01,arima,0.583053586720733
+CMAC Arequipa,Caja municipal,2025-10-01,suavizado,0.529985915689397
+CMAC Arequipa,Caja municipal,2025-11-01,ingenuo,0.40504968967016364
+CMAC Arequipa,Caja municipal,2025-11-01,arima,0.2790247012876577
+CMAC Arequipa,Caja municipal,2025-11-01,suavizado,0.18019881360231724
+CMAC Arequipa,Caja municipal,2025-12-01,ingenuo,0.26753110918960327
+CMAC Arequipa,Caja municipal,2025-12-01,arima,0.2013471495053009
+CMAC Arequipa,Caja municipal,2025-12-01,suavizado,0.10530106488896059
+CMAC Arequipa,Caja municipal,2026-01-01,ingenuo,0.3455929822679753
+CMAC Arequipa,Caja municipal,2026-01-01,arima,0.3337927276771116
+CMAC Arequipa,Caja municipal,2026-01-01,suavizado,0.19512565575543853
+CMAC Arequipa,Caja municipal,2026-02-01,ingenuo,0.46871867794034827
+CMAC Arequipa,Caja municipal,2026-02-01,arima,0.4665876502646122
+CMAC Arequipa,Caja municipal,2026-02-01,suavizado,0.370135814858463
+CMAC Arequipa,Caja municipal,2026-03-01,ingenuo,0.48056977874037815
+CMAC Arequipa,Caja municipal,2026-03-01,arima,0.4288322983114849
+CMAC Arequipa,Caja municipal,2026-03-01,suavizado,0.3513184658357084
+CMAC Arequipa,Caja municipal,2026-04-01,ingenuo,0.4254806092385717
+CMAC Arequipa,Caja municipal,2026-04-01,arima,0.3458221678524211
+CMAC Arequipa,Caja municipal,2026-04-01,suavizado,0.2402505487123161
+CMAC Cusco,Caja municipal,2023-01-01,ingenuo,0.5525689978030016
+CMAC Cusco,Caja municipal,2023-01-01,arima,0.5992136871635317
+CMAC Cusco,Caja municipal,2023-01-01,suavizado,0.822317627583133
+CMAC Cusco,Caja municipal,2023-02-01,ingenuo,0.7011287555131122
+CMAC Cusco,Caja municipal,2023-02-01,arima,0.7101569123631949
+CMAC Cusco,Caja municipal,2023-02-01,suavizado,1.0217759690224273
+CMAC Cusco,Caja municipal,2023-03-01,ingenuo,0.2263867398280833
+CMAC Cusco,Caja municipal,2023-03-01,arima,0.1934314348771918
+CMAC Cusco,Caja municipal,2023-03-01,suavizado,0.21933007154105852
+CMAC Cusco,Caja municipal,2023-04-01,ingenuo,0.3025036271259429
+CMAC Cusco,Caja municipal,2023-04-01,arima,0.3292380099010255
+CMAC Cusco,Caja municipal,2023-04-01,suavizado,0.3182707572171055
+CMAC Cusco,Caja municipal,2023-05-01,ingenuo,0.3494680435403434
+CMAC Cusco,Caja municipal,2023-05-01,arima,0.34393406254167874
+CMAC Cusco,Caja municipal,2023-05-01,suavizado,0.36558840167937995
+CMAC Cusco,Caja municipal,2023-06-01,ingenuo,0.6307898713067083
+CMAC Cusco,Caja municipal,2023-06-01,arima,0.6729128618221117
+CMAC Cusco,Caja municipal,2023-06-01,suavizado,0.6547421519561265
+CMAC Cusco,Caja municipal,2023-07-01,ingenuo,0.23356635324665653
+CMAC Cusco,Caja municipal,2023-07-01,arima,0.22080742351702906
+CMAC Cusco,Caja municipal,2023-07-01,suavizado,0.24099191317897942
+CMAC Cusco,Caja municipal,2023-08-01,ingenuo,0.30324049639023015
+CMAC Cusco,Caja municipal,2023-08-01,arima,0.3032949250075472
+CMAC Cusco,Caja municipal,2023-08-01,suavizado,0.31202260394992026
+CMAC Cusco,Caja municipal,2023-09-01,ingenuo,0.29368839850922707
+CMAC Cusco,Caja municipal,2023-09-01,arima,0.28584702059816863
+CMAC Cusco,Caja municipal,2023-09-01,suavizado,0.30221214737803254
+CMAC Cusco,Caja municipal,2023-10-01,ingenuo,0.27324520292014015
+CMAC Cusco,Caja municipal,2023-10-01,arima,0.2810252933460828
+CMAC Cusco,Caja municipal,2023-10-01,suavizado,0.2783922718639135
+CMAC Cusco,Caja municipal,2023-11-01,ingenuo,0.37362317451371857
+CMAC Cusco,Caja municipal,2023-11-01,arima,0.3757758548463837
+CMAC Cusco,Caja municipal,2023-11-01,suavizado,0.3803346166099981
+CMAC Cusco,Caja municipal,2023-12-01,ingenuo,0.8730309715980366
+CMAC Cusco,Caja municipal,2023-12-01,arima,0.9207677770152873
+CMAC Cusco,Caja municipal,2023-12-01,suavizado,0.8869763992279536
+CMAC Cusco,Caja municipal,2024-01-01,ingenuo,0.6392110621485148
+CMAC Cusco,Caja municipal,2024-01-01,arima,0.6264658125033665
+CMAC Cusco,Caja municipal,2024-01-01,suavizado,0.6492139712291141
+CMAC Cusco,Caja municipal,2024-02-01,ingenuo,0.5313140307882981
+CMAC Cusco,Caja municipal,2024-02-01,arima,0.5214288854976772
+CMAC Cusco,Caja municipal,2024-02-01,suavizado,0.5397284927921436
+CMAC Cusco,Caja municipal,2024-03-01,ingenuo,0.1825555903738779
+CMAC Cusco,Caja municipal,2024-03-01,arima,0.17441068464015208
+CMAC Cusco,Caja municipal,2024-03-01,suavizado,0.13973313320638825
+CMAC Cusco,Caja municipal,2024-04-01,ingenuo,0.26530836632793786
+CMAC Cusco,Caja municipal,2024-04-01,arima,0.2660297580421311
+CMAC Cusco,Caja municipal,2024-04-01,suavizado,0.2585072365920887
+CMAC Cusco,Caja municipal,2024-05-01,ingenuo,0.3368709500890403
+CMAC Cusco,Caja municipal,2024-05-01,arima,0.3491727439954449
+CMAC Cusco,Caja municipal,2024-05-01,suavizado,0.44596428553549233
+CMAC Cusco,Caja municipal,2024-06-01,ingenuo,0.35997083958761955
+CMAC Cusco,Caja municipal,2024-06-01,arima,0.35741395358912076
+CMAC Cusco,Caja municipal,2024-06-01,suavizado,0.40496465605632315
+CMAC Cusco,Caja municipal,2024-07-01,ingenuo,0.6152763156726108
+CMAC Cusco,Caja municipal,2024-07-01,arima,0.6239896683965883
+CMAC Cusco,Caja municipal,2024-07-01,suavizado,0.7059543597800123
+CMAC Cusco,Caja municipal,2024-08-01,ingenuo,0.5875394362566265
+CMAC Cusco,Caja municipal,2024-08-01,arima,0.5832545306596177
+CMAC Cusco,Caja municipal,2024-08-01,suavizado,0.6429599524157416
+CMAC Cusco,Caja municipal,2024-09-01,ingenuo,0.38412393803150957
+CMAC Cusco,Caja municipal,2024-09-01,arima,0.37368602355453806
+CMAC Cusco,Caja municipal,2024-09-01,suavizado,0.367578412625526
+CMAC Cusco,Caja municipal,2024-10-01,ingenuo,0.07881404522538664
+CMAC Cusco,Caja municipal,2024-10-01,arima,0.07222675812790398
+CMAC Cusco,Caja municipal,2024-10-01,suavizado,0.07513272463085412
+CMAC Cusco,Caja municipal,2024-11-01,ingenuo,0.2196265525592862
+CMAC Cusco,Caja municipal,2024-11-01,arima,0.2261999715047153
+CMAC Cusco,Caja municipal,2024-11-01,suavizado,0.21422457005928988
+CMAC Cusco,Caja municipal,2024-12-01,ingenuo,0.10831330895279996
+CMAC Cusco,Caja municipal,2024-12-01,arima,0.10578456766548516
+CMAC Cusco,Caja municipal,2024-12-01,suavizado,0.10431107571361069
+CMAC Cusco,Caja municipal,2025-01-01,ingenuo,0.2230582474830567
+CMAC Cusco,Caja municipal,2025-01-01,arima,0.2264462811353861
+CMAC Cusco,Caja municipal,2025-01-01,suavizado,0.21782251912824777
+CMAC Cusco,Caja municipal,2025-02-01,ingenuo,0.21528261820028258
+CMAC Cusco,Caja municipal,2025-02-01,arima,0.212674838558473
+CMAC Cusco,Caja municipal,2025-02-01,suavizado,0.21005667054287955
+CMAC Cusco,Caja municipal,2025-03-01,ingenuo,0.2546224090220835
+CMAC Cusco,Caja municipal,2025-03-01,arima,0.25288988349841474
+CMAC Cusco,Caja municipal,2025-03-01,suavizado,0.2494708894543828
+CMAC Cusco,Caja municipal,2025-04-01,ingenuo,0.2377136768535865
+CMAC Cusco,Caja municipal,2025-04-01,arima,0.23453931689015647
+CMAC Cusco,Caja municipal,2025-04-01,suavizado,0.2325268607916454
+CMAC Cusco,Caja municipal,2025-05-01,ingenuo,0.21574228531985482
+CMAC Cusco,Caja municipal,2025-05-01,arima,0.21283674838084896
+CMAC Cusco,Caja municipal,2025-05-01,suavizado,0.21053889253111788
+CMAC Cusco,Caja municipal,2025-06-01,ingenuo,0.29491661664918195
+CMAC Cusco,Caja municipal,2025-06-01,arima,0.29417624167309125
+CMAC Cusco,Caja municipal,2025-06-01,suavizado,0.2898546765438126
+CMAC Cusco,Caja municipal,2025-07-01,ingenuo,0.31627165385784267
+CMAC Cusco,Caja municipal,2025-07-01,arima,0.3138430963153673
+CMAC Cusco,Caja municipal,2025-07-01,suavizado,0.31122410216667457
+CMAC Cusco,Caja municipal,2025-08-01,ingenuo,0.30736575201332395
+CMAC Cusco,Caja municipal,2025-08-01,arima,0.30345892613264064
+CMAC Cusco,Caja municipal,2025-08-01,suavizado,0.3022209595920405
+CMAC Cusco,Caja municipal,2025-09-01,ingenuo,0.22418605797801497
+CMAC Cusco,Caja municipal,2025-09-01,arima,0.2215348797018565
+CMAC Cusco,Caja municipal,2025-09-01,suavizado,0.2202987313745588
+CMAC Cusco,Caja municipal,2025-10-01,ingenuo,0.30923969974529175
+CMAC Cusco,Caja municipal,2025-10-01,arima,0.3099802136345806
+CMAC Cusco,Caja municipal,2025-10-01,suavizado,0.3045105918728305
+CMAC Cusco,Caja municipal,2025-11-01,ingenuo,0.4058855197592955
+CMAC Cusco,Caja municipal,2025-11-01,arima,0.40636243332872474
+CMAC Cusco,Caja municipal,2025-11-01,suavizado,0.40084953123820694
+CMAC Cusco,Caja municipal,2025-12-01,ingenuo,0.17827366042850037
+CMAC Cusco,Caja municipal,2025-12-01,arima,0.17021003696651102
+CMAC Cusco,Caja municipal,2025-12-01,suavizado,0.17295019096097652
+CMAC Cusco,Caja municipal,2026-01-01,ingenuo,0.24848078196350695
+CMAC Cusco,Caja municipal,2026-01-01,arima,0.24945036601928314
+CMAC Cusco,Caja municipal,2026-01-01,suavizado,0.24286760204064203
+CMAC Cusco,Caja municipal,2026-02-01,ingenuo,0.15976903307477994
+CMAC Cusco,Caja municipal,2026-02-01,arima,0.15475366472831809
+CMAC Cusco,Caja municipal,2026-02-01,suavizado,0.1537761570880448
+CMAC Cusco,Caja municipal,2026-03-01,ingenuo,0.10185856007548037
+CMAC Cusco,Caja municipal,2026-03-01,arima,0.099105900483255
+CMAC Cusco,Caja municipal,2026-03-01,suavizado,0.09618331741194137
+CMAC Cusco,Caja municipal,2026-04-01,ingenuo,0.1450701601207487
+CMAC Cusco,Caja municipal,2026-04-01,arima,0.14589823710900207
+CMAC Cusco,Caja municipal,2026-04-01,suavizado,0.13907693902607235
+CMAC Del Santa,Caja municipal,2023-01-01,ingenuo,0.8205547050627645
+CMAC Del Santa,Caja municipal,2023-01-01,arima,0.6527732302955686
+CMAC Del Santa,Caja municipal,2023-01-01,suavizado,2.1148791785641348
+CMAC Del Santa,Caja municipal,2023-02-01,ingenuo,0.24734225736217366
+CMAC Del Santa,Caja municipal,2023-02-01,arima,0.21058820737865544
+CMAC Del Santa,Caja municipal,2023-02-01,suavizado,0.8847068201683156
+CMAC Del Santa,Caja municipal,2023-03-01,ingenuo,0.285927255611762
+CMAC Del Santa,Caja municipal,2023-03-01,arima,0.2788827438753951
+CMAC Del Santa,Caja municipal,2023-03-01,suavizado,0.6271741830470168
+CMAC Del Santa,Caja municipal,2023-04-01,ingenuo,0.43915324549411466
+CMAC Del Santa,Caja municipal,2023-04-01,arima,0.45348431840981923
+CMAC Del Santa,Caja municipal,2023-04-01,suavizado,0.513043028493222
+CMAC Del Santa,Caja municipal,2023-05-01,ingenuo,0.537757562561595
+CMAC Del Santa,Caja municipal,2023-05-01,arima,0.5464007066993094
+CMAC Del Santa,Caja municipal,2023-05-01,suavizado,0.7445789553006081
+CMAC Del Santa,Caja municipal,2023-06-01,ingenuo,1.0690344176193365
+CMAC Del Santa,Caja municipal,2023-06-01,arima,1.1597272053711505
+CMAC Del Santa,Caja municipal,2023-06-01,suavizado,1.4950527639267197
+CMAC Del Santa,Caja municipal,2023-07-01,ingenuo,1.2214393347215324
+CMAC Del Santa,Caja municipal,2023-07-01,arima,1.1847684448817466
+CMAC Del Santa,Caja municipal,2023-07-01,suavizado,1.5068597126428849
+CMAC Del Santa,Caja municipal,2023-08-01,ingenuo,1.3160666428677728
+CMAC Del Santa,Caja municipal,2023-08-01,arima,1.2610731846559702
+CMAC Del Santa,Caja municipal,2023-08-01,suavizado,1.4552335672909387
+CMAC Del Santa,Caja municipal,2023-09-01,ingenuo,1.4413733050089297
+CMAC Del Santa,Caja municipal,2023-09-01,arima,1.3833665475762211
+CMAC Del Santa,Caja municipal,2023-09-01,suavizado,1.4577628127517055
+CMAC Del Santa,Caja municipal,2023-10-01,ingenuo,0.9735182009429911
+CMAC Del Santa,Caja municipal,2023-10-01,arima,0.9704464429228224
+CMAC Del Santa,Caja municipal,2023-10-01,suavizado,0.9483972105352491
+CMAC Del Santa,Caja municipal,2023-11-01,ingenuo,1.0374253301660374
+CMAC Del Santa,Caja municipal,2023-11-01,arima,1.0476458531880468
+CMAC Del Santa,Caja municipal,2023-11-01,suavizado,1.0351178673116535
+CMAC Del Santa,Caja municipal,2023-12-01,ingenuo,1.0700147053617381
+CMAC Del Santa,Caja municipal,2023-12-01,arima,1.0625614764722284
+CMAC Del Santa,Caja municipal,2023-12-01,suavizado,1.054595393498517
+CMAC Del Santa,Caja municipal,2024-01-01,ingenuo,0.9378221925881366
+CMAC Del Santa,Caja municipal,2024-01-01,arima,0.9420018431393761
+CMAC Del Santa,Caja municipal,2024-01-01,suavizado,1.0604444567746807
+CMAC Del Santa,Caja municipal,2024-02-01,ingenuo,1.177239497536248
+CMAC Del Santa,Caja municipal,2024-02-01,arima,1.218614877080949
+CMAC Del Santa,Caja municipal,2024-02-01,suavizado,1.3626127390810867
+CMAC Del Santa,Caja municipal,2024-03-01,ingenuo,1.4618845621727325
+CMAC Del Santa,Caja municipal,2024-03-01,arima,1.5711880667348765
+CMAC Del Santa,Caja municipal,2024-03-01,suavizado,1.9048968115451066
+CMAC Del Santa,Caja municipal,2024-04-01,ingenuo,2.1826163895976585
+CMAC Del Santa,Caja municipal,2024-04-01,arima,2.6486337038633008
+CMAC Del Santa,Caja municipal,2024-04-01,suavizado,2.394303120131239
+CMAC Del Santa,Caja municipal,2024-05-01,ingenuo,2.0679462459948144
+CMAC Del Santa,Caja municipal,2024-05-01,arima,1.9963878751871862
+CMAC Del Santa,Caja municipal,2024-05-01,suavizado,2.1534363653505264
+CMAC Del Santa,Caja municipal,2024-06-01,ingenuo,1.4243901150368847
+CMAC Del Santa,Caja municipal,2024-06-01,arima,1.3297265330674026
+CMAC Del Santa,Caja municipal,2024-06-01,suavizado,1.3871572745296523
+CMAC Del Santa,Caja municipal,2024-07-01,ingenuo,0.8590044382564734
+CMAC Del Santa,Caja municipal,2024-07-01,arima,0.8311936470663724
+CMAC Del Santa,Caja municipal,2024-07-01,suavizado,0.8561538114005905
+CMAC Del Santa,Caja municipal,2024-08-01,ingenuo,0.7170961577781538
+CMAC Del Santa,Caja municipal,2024-08-01,arima,0.7202007831351391
+CMAC Del Santa,Caja municipal,2024-08-01,suavizado,0.8116960509393957
+CMAC Del Santa,Caja municipal,2024-09-01,ingenuo,0.8435825978550188
+CMAC Del Santa,Caja municipal,2024-09-01,arima,0.8537765497176792
+CMAC Del Santa,Caja municipal,2024-09-01,suavizado,1.0119046189925314
+CMAC Del Santa,Caja municipal,2024-10-01,ingenuo,1.0250935188056103
+CMAC Del Santa,Caja municipal,2024-10-01,arima,1.0576341764932635
+CMAC Del Santa,Caja municipal,2024-10-01,suavizado,1.272079512065207
+CMAC Del Santa,Caja municipal,2024-11-01,ingenuo,0.9516987496822497
+CMAC Del Santa,Caja municipal,2024-11-01,arima,0.9427742340629249
+CMAC Del Santa,Caja municipal,2024-11-01,suavizado,1.143718201158615
+CMAC Del Santa,Caja municipal,2024-12-01,ingenuo,0.8301525703699738
+CMAC Del Santa,Caja municipal,2024-12-01,arima,1.0039578046237978
+CMAC Del Santa,Caja municipal,2024-12-01,suavizado,0.8871115653276324
+CMAC Del Santa,Caja municipal,2025-01-01,ingenuo,1.33228071928408
+CMAC Del Santa,Caja municipal,2025-01-01,arima,1.344307583185307
+CMAC Del Santa,Caja municipal,2025-01-01,suavizado,1.3993158850359444
+CMAC Del Santa,Caja municipal,2025-02-01,ingenuo,1.6156557549482777
+CMAC Del Santa,Caja municipal,2025-02-01,arima,1.5947928554071336
+CMAC Del Santa,Caja municipal,2025-02-01,suavizado,1.6483082175431274
+CMAC Del Santa,Caja municipal,2025-03-01,ingenuo,1.5811674028431175
+CMAC Del Santa,Caja municipal,2025-03-01,arima,1.5156511414556864
+CMAC Del Santa,Caja municipal,2025-03-01,suavizado,1.5383041383350158
+CMAC Del Santa,Caja municipal,2025-04-01,ingenuo,1.4746905128568522
+CMAC Del Santa,Caja municipal,2025-04-01,arima,1.401278697290776
+CMAC Del Santa,Caja municipal,2025-04-01,suavizado,1.3617017492589063
+CMAC Del Santa,Caja municipal,2025-05-01,ingenuo,1.237578288824628
+CMAC Del Santa,Caja municipal,2025-05-01,arima,1.1822753329741147
+CMAC Del Santa,Caja municipal,2025-05-01,suavizado,1.0843891683377247
+CMAC Del Santa,Caja municipal,2025-06-01,ingenuo,1.0707585234336197
+CMAC Del Santa,Caja municipal,2025-06-01,arima,1.0225517815336929
+CMAC Del Santa,Caja municipal,2025-06-01,suavizado,0.8909310486933896
+CMAC Del Santa,Caja municipal,2025-07-01,ingenuo,0.47075514140725616
+CMAC Del Santa,Caja municipal,2025-07-01,arima,0.3989497950911514
+CMAC Del Santa,Caja municipal,2025-07-01,suavizado,0.3501525190203581
+CMAC Del Santa,Caja municipal,2025-08-01,ingenuo,0.6514604516189637
+CMAC Del Santa,Caja municipal,2025-08-01,arima,0.6427357846564495
+CMAC Del Santa,Caja municipal,2025-08-01,suavizado,0.5285125104761838
+CMAC Del Santa,Caja municipal,2025-09-01,ingenuo,0.5146912519408566
+CMAC Del Santa,Caja municipal,2025-09-01,arima,0.49168311694316486
+CMAC Del Santa,Caja municipal,2025-09-01,suavizado,0.4414567033394074
+CMAC Del Santa,Caja municipal,2025-10-01,ingenuo,0.4916541338477047
+CMAC Del Santa,Caja municipal,2025-10-01,arima,0.5108280825281998
+CMAC Del Santa,Caja municipal,2025-10-01,suavizado,0.6589206753710419
+CMAC Del Santa,Caja municipal,2025-11-01,ingenuo,1.1476546043300992
+CMAC Del Santa,Caja municipal,2025-11-01,arima,1.3170365035098364
+CMAC Del Santa,Caja municipal,2025-11-01,suavizado,1.088280006050146
+CMAC Del Santa,Caja municipal,2025-12-01,ingenuo,0.8454465182935174
+CMAC Del Santa,Caja municipal,2025-12-01,arima,0.7841600626606864
+CMAC Del Santa,Caja municipal,2025-12-01,suavizado,0.7269531366068582
+CMAC Del Santa,Caja municipal,2026-01-01,ingenuo,0.4338731312939137
+CMAC Del Santa,Caja municipal,2026-01-01,arima,0.3659396116567108
+CMAC Del Santa,Caja municipal,2026-01-01,suavizado,0.2773952514708178
+CMAC Del Santa,Caja municipal,2026-02-01,ingenuo,0.40239173885716567
+CMAC Del Santa,Caja municipal,2026-02-01,arima,0.5178905550543863
+CMAC Del Santa,Caja municipal,2026-02-01,suavizado,0.6769654699464906
+CMAC Del Santa,Caja municipal,2026-03-01,ingenuo,0.27194084545377323
+CMAC Del Santa,Caja municipal,2026-03-01,arima,0.3210204553338931
+CMAC Del Santa,Caja municipal,2026-03-01,suavizado,0.1655026861138511
+CMAC Del Santa,Caja municipal,2026-04-01,ingenuo,0.5753054600560628
+CMAC Del Santa,Caja municipal,2026-04-01,arima,0.60319951205905
+CMAC Del Santa,Caja municipal,2026-04-01,suavizado,0.4810072033465147
+CMAC Huancayo,Caja municipal,2023-01-01,ingenuo,0.42954135126062437
+CMAC Huancayo,Caja municipal,2023-01-01,arima,0.49357001596134015
+CMAC Huancayo,Caja municipal,2023-01-01,suavizado,0.4900830588172762
+CMAC Huancayo,Caja municipal,2023-02-01,ingenuo,0.4290750730140573
+CMAC Huancayo,Caja municipal,2023-02-01,arima,0.43834972607896533
+CMAC Huancayo,Caja municipal,2023-02-01,suavizado,0.44257435067981826
+CMAC Huancayo,Caja municipal,2023-03-01,ingenuo,0.7264408569050073
+CMAC Huancayo,Caja municipal,2023-03-01,arima,0.7133320483671605
+CMAC Huancayo,Caja municipal,2023-03-01,suavizado,0.7170974700514714
+CMAC Huancayo,Caja municipal,2023-04-01,ingenuo,0.5137431160356033
+CMAC Huancayo,Caja municipal,2023-04-01,arima,0.5340767159323879
+CMAC Huancayo,Caja municipal,2023-04-01,suavizado,0.5262446318623167
+CMAC Huancayo,Caja municipal,2023-05-01,ingenuo,0.7188428085896098
+CMAC Huancayo,Caja municipal,2023-05-01,arima,0.7101350505000138
+CMAC Huancayo,Caja municipal,2023-05-01,suavizado,0.7140836469008528
+CMAC Huancayo,Caja municipal,2023-06-01,ingenuo,0.3983612912288799
+CMAC Huancayo,Caja municipal,2023-06-01,arima,0.4252306148930427
+CMAC Huancayo,Caja municipal,2023-06-01,suavizado,0.4071317097387624
+CMAC Huancayo,Caja municipal,2023-07-01,ingenuo,0.2366057688645835
+CMAC Huancayo,Caja municipal,2023-07-01,arima,0.25142867243018713
+CMAC Huancayo,Caja municipal,2023-07-01,suavizado,0.23732484288944647
+CMAC Huancayo,Caja municipal,2023-08-01,ingenuo,0.21492664483695822
+CMAC Huancayo,Caja municipal,2023-08-01,arima,0.2209204166748647
+CMAC Huancayo,Caja municipal,2023-08-01,suavizado,0.20148529664033235
+CMAC Huancayo,Caja municipal,2023-09-01,ingenuo,0.33353545383668326
+CMAC Huancayo,Caja municipal,2023-09-01,arima,0.33430296851425556
+CMAC Huancayo,Caja municipal,2023-09-01,suavizado,0.3112058743156359
+CMAC Huancayo,Caja municipal,2023-10-01,ingenuo,0.34972579391995656
+CMAC Huancayo,Caja municipal,2023-10-01,arima,0.3494802583283727
+CMAC Huancayo,Caja municipal,2023-10-01,suavizado,0.33202812047370794
+CMAC Huancayo,Caja municipal,2023-11-01,ingenuo,0.5179183380110031
+CMAC Huancayo,Caja municipal,2023-11-01,arima,0.5048681488030571
+CMAC Huancayo,Caja municipal,2023-11-01,suavizado,0.47542825115928994
+CMAC Huancayo,Caja municipal,2023-12-01,ingenuo,0.9888630383974938
+CMAC Huancayo,Caja municipal,2023-12-01,arima,0.9598995270906744
+CMAC Huancayo,Caja municipal,2023-12-01,suavizado,0.9403011991123482
+CMAC Huancayo,Caja municipal,2024-01-01,ingenuo,0.547998034268859
+CMAC Huancayo,Caja municipal,2024-01-01,arima,0.5933124052471258
+CMAC Huancayo,Caja municipal,2024-01-01,suavizado,0.555507030236039
+CMAC Huancayo,Caja municipal,2024-02-01,ingenuo,0.43026866026594507
+CMAC Huancayo,Caja municipal,2024-02-01,arima,0.4449694927717231
+CMAC Huancayo,Caja municipal,2024-02-01,suavizado,0.406431795042852
+CMAC Huancayo,Caja municipal,2024-03-01,ingenuo,0.03861255301451679
+CMAC Huancayo,Caja municipal,2024-03-01,arima,0.043316776946915304
+CMAC Huancayo,Caja municipal,2024-03-01,suavizado,0.04112095214943453
+CMAC Huancayo,Caja municipal,2024-04-01,ingenuo,0.05863296416109002
+CMAC Huancayo,Caja municipal,2024-04-01,arima,0.05861952612206892
+CMAC Huancayo,Caja municipal,2024-04-01,suavizado,0.07558999115474958
+CMAC Huancayo,Caja municipal,2024-05-01,ingenuo,0.1333694207730519
+CMAC Huancayo,Caja municipal,2024-05-01,arima,0.13201600271444702
+CMAC Huancayo,Caja municipal,2024-05-01,suavizado,0.17125974422061305
+CMAC Huancayo,Caja municipal,2024-06-01,ingenuo,0.2342441460350968
+CMAC Huancayo,Caja municipal,2024-06-01,arima,0.2355967538657732
+CMAC Huancayo,Caja municipal,2024-06-01,suavizado,0.2722522574780261
+CMAC Huancayo,Caja municipal,2024-07-01,ingenuo,0.28793541574279696
+CMAC Huancayo,Caja municipal,2024-07-01,arima,0.2852557164556149
+CMAC Huancayo,Caja municipal,2024-07-01,suavizado,0.33291602400667336
+CMAC Huancayo,Caja municipal,2024-08-01,ingenuo,0.32975184763414145
+CMAC Huancayo,Caja municipal,2024-08-01,arima,0.3277314209642072
+CMAC Huancayo,Caja municipal,2024-08-01,suavizado,0.35531108034742065
+CMAC Huancayo,Caja municipal,2024-09-01,ingenuo,0.27142316453530047
+CMAC Huancayo,Caja municipal,2024-09-01,arima,0.2746200207139832
+CMAC Huancayo,Caja municipal,2024-09-01,suavizado,0.27268377422019857
+CMAC Huancayo,Caja municipal,2024-10-01,ingenuo,0.3137538417431183
+CMAC Huancayo,Caja municipal,2024-10-01,arima,0.31379898789820126
+CMAC Huancayo,Caja municipal,2024-10-01,suavizado,0.29427441080326594
+CMAC Huancayo,Caja municipal,2024-11-01,ingenuo,0.49356089321542695
+CMAC Huancayo,Caja municipal,2024-11-01,arima,0.4809952720046673
+CMAC Huancayo,Caja municipal,2024-11-01,suavizado,0.44603979841861624
+CMAC Huancayo,Caja municipal,2024-12-01,ingenuo,0.8666261075302054
+CMAC Huancayo,Caja municipal,2024-12-01,arima,0.8456678747113645
+CMAC Huancayo,Caja municipal,2024-12-01,suavizado,0.8169462521836725
+CMAC Huancayo,Caja municipal,2025-01-01,ingenuo,0.31991553343800616
+CMAC Huancayo,Caja municipal,2025-01-01,arima,0.36296987683399307
+CMAC Huancayo,Caja municipal,2025-01-01,suavizado,0.3188556207613537
+CMAC Huancayo,Caja municipal,2025-02-01,ingenuo,0.056276220449830085
+CMAC Huancayo,Caja municipal,2025-02-01,arima,0.051990157394683045
+CMAC Huancayo,Caja municipal,2025-02-01,suavizado,0.07537625223935462
+CMAC Huancayo,Caja municipal,2025-03-01,ingenuo,0.09197930359297013
+CMAC Huancayo,Caja municipal,2025-03-01,arima,0.09223262115157678
+CMAC Huancayo,Caja municipal,2025-03-01,suavizado,0.1272493252039637
+CMAC Huancayo,Caja municipal,2025-04-01,ingenuo,0.3091591228726845
+CMAC Huancayo,Caja municipal,2025-04-01,arima,0.3022795164063887
+CMAC Huancayo,Caja municipal,2025-04-01,suavizado,0.3544732502314886
+CMAC Huancayo,Caja municipal,2025-05-01,ingenuo,0.46068446054624196
+CMAC Huancayo,Caja municipal,2025-05-01,arima,0.4649098186173413
+CMAC Huancayo,Caja municipal,2025-05-01,suavizado,0.5148911224582576
+CMAC Huancayo,Caja municipal,2025-06-01,ingenuo,0.6428275582463786
+CMAC Huancayo,Caja municipal,2025-06-01,arima,0.6457906859611762
+CMAC Huancayo,Caja municipal,2025-06-01,suavizado,0.6885410350578561
+CMAC Huancayo,Caja municipal,2025-07-01,ingenuo,0.9001793451266334
+CMAC Huancayo,Caja municipal,2025-07-01,arima,0.8980958690622461
+CMAC Huancayo,Caja municipal,2025-07-01,suavizado,0.9456331146672944
+CMAC Huancayo,Caja municipal,2025-08-01,ingenuo,1.071658764093382
+CMAC Huancayo,Caja municipal,2025-08-01,arima,1.0735350978090976
+CMAC Huancayo,Caja municipal,2025-08-01,suavizado,1.1194351792637052
+CMAC Huancayo,Caja municipal,2025-09-01,ingenuo,1.0563686354751212
+CMAC Huancayo,Caja municipal,2025-09-01,arima,1.0670999218409567
+CMAC Huancayo,Caja municipal,2025-09-01,suavizado,1.1088236633041744
+CMAC Huancayo,Caja municipal,2025-10-01,ingenuo,0.5525448028497103
+CMAC Huancayo,Caja municipal,2025-10-01,arima,0.5823737639474795
+CMAC Huancayo,Caja municipal,2025-10-01,suavizado,0.6111947895937285
+CMAC Huancayo,Caja municipal,2025-11-01,ingenuo,0.16075167272616206
+CMAC Huancayo,Caja municipal,2025-11-01,arima,0.15689932230982281
+CMAC Huancayo,Caja municipal,2025-11-01,suavizado,0.14977122466969753
+CMAC Huancayo,Caja municipal,2025-12-01,ingenuo,0.4938380379104251
+CMAC Huancayo,Caja municipal,2025-12-01,arima,0.4850135297562696
+CMAC Huancayo,Caja municipal,2025-12-01,suavizado,0.47964523222841987
+CMAC Huancayo,Caja municipal,2026-01-01,ingenuo,0.29659254242800737
+CMAC Huancayo,Caja municipal,2026-01-01,arima,0.3046415644879293
+CMAC Huancayo,Caja municipal,2026-01-01,suavizado,0.2913155844622836
+CMAC Huancayo,Caja municipal,2026-02-01,ingenuo,0.18800399700174797
+CMAC Huancayo,Caja municipal,2026-02-01,arima,0.1919888977011479
+CMAC Huancayo,Caja municipal,2026-02-01,suavizado,0.17605789149552317
+CMAC Huancayo,Caja municipal,2026-03-01,ingenuo,0.18042129729880182
+CMAC Huancayo,Caja municipal,2026-03-01,arima,0.18130558435127883
+CMAC Huancayo,Caja municipal,2026-03-01,suavizado,0.16481783128843133
+CMAC Huancayo,Caja municipal,2026-04-01,ingenuo,0.1618186784295054
+CMAC Huancayo,Caja municipal,2026-04-01,arima,0.16252934037567016
+CMAC Huancayo,Caja municipal,2026-04-01,suavizado,0.14555394691487114
+CMAC Ica,Caja municipal,2023-01-01,ingenuo,0.21455362064132188
+CMAC Ica,Caja municipal,2023-01-01,arima,0.26402292796462906
+CMAC Ica,Caja municipal,2023-01-01,suavizado,0.251026738994048
+CMAC Ica,Caja municipal,2023-02-01,ingenuo,0.27184303233904333
+CMAC Ica,Caja municipal,2023-02-01,arima,0.2702761205280006
+CMAC Ica,Caja municipal,2023-02-01,suavizado,0.2718519971152335
+CMAC Ica,Caja municipal,2023-03-01,ingenuo,0.3670586275908699
+CMAC Ica,Caja municipal,2023-03-01,arima,0.3518499051086941
+CMAC Ica,Caja municipal,2023-03-01,suavizado,0.3523452076916291
+CMAC Ica,Caja municipal,2023-04-01,ingenuo,0.4690672102983002
+CMAC Ica,Caja municipal,2023-04-01,arima,0.44964513760992936
+CMAC Ica,Caja municipal,2023-04-01,suavizado,0.445255052379502
+CMAC Ica,Caja municipal,2023-05-01,ingenuo,0.5214307418612082
+CMAC Ica,Caja municipal,2023-05-01,arima,0.5197243523838537
+CMAC Ica,Caja municipal,2023-05-01,suavizado,0.5214192997274294
+CMAC Ica,Caja municipal,2023-06-01,ingenuo,0.7871023504523116
+CMAC Ica,Caja municipal,2023-06-01,arima,0.7808455317858481
+CMAC Ica,Caja municipal,2023-06-01,suavizado,0.7827658137900256
+CMAC Ica,Caja municipal,2023-07-01,ingenuo,1.2396220707408834
+CMAC Ica,Caja municipal,2023-07-01,arima,1.1819748625969029
+CMAC Ica,Caja municipal,2023-07-01,suavizado,1.1414823436455528
+CMAC Ica,Caja municipal,2023-08-01,ingenuo,1.6383964141501746
+CMAC Ica,Caja municipal,2023-08-01,arima,1.613206338476622
+CMAC Ica,Caja municipal,2023-08-01,suavizado,1.564170518402669
+CMAC Ica,Caja municipal,2023-09-01,ingenuo,0.5979161470463867
+CMAC Ica,Caja municipal,2023-09-01,arima,0.8039640583632779
+CMAC Ica,Caja municipal,2023-09-01,suavizado,0.9101211722636395
+CMAC Ica,Caja municipal,2023-10-01,ingenuo,0.5285812434504419
+CMAC Ica,Caja municipal,2023-10-01,arima,0.553648560221153
+CMAC Ica,Caja municipal,2023-10-01,suavizado,0.6696952313943777
+CMAC Ica,Caja municipal,2023-11-01,ingenuo,0.3333668274674421
+CMAC Ica,Caja municipal,2023-11-01,arima,0.3658731926165646
+CMAC Ica,Caja municipal,2023-11-01,suavizado,0.42537139586460987
+CMAC Ica,Caja municipal,2023-12-01,ingenuo,0.5763880343605966
+CMAC Ica,Caja municipal,2023-12-01,arima,0.4683469069691288
+CMAC Ica,Caja municipal,2023-12-01,suavizado,0.40274789728834365
+CMAC Ica,Caja municipal,2024-01-01,ingenuo,0.2427273682362799
+CMAC Ica,Caja municipal,2024-01-01,arima,0.2993987805024845
+CMAC Ica,Caja municipal,2024-01-01,suavizado,0.2895305707513187
+CMAC Ica,Caja municipal,2024-02-01,ingenuo,0.33379399247126873
+CMAC Ica,Caja municipal,2024-02-01,arima,0.33399630717443457
+CMAC Ica,Caja municipal,2024-02-01,suavizado,0.3438338980393844
+CMAC Ica,Caja municipal,2024-03-01,ingenuo,0.3431412234174796
+CMAC Ica,Caja municipal,2024-03-01,arima,0.3506500600256663
+CMAC Ica,Caja municipal,2024-03-01,suavizado,0.35756354071022356
+CMAC Ica,Caja municipal,2024-04-01,ingenuo,0.46967325480482236
+CMAC Ica,Caja municipal,2024-04-01,arima,0.449590127690489
+CMAC Ica,Caja municipal,2024-04-01,suavizado,0.44476133650779826
+CMAC Ica,Caja municipal,2024-05-01,ingenuo,0.33359560131959826
+CMAC Ica,Caja municipal,2024-05-01,arima,0.35861714792076116
+CMAC Ica,Caja municipal,2024-05-01,suavizado,0.3632516067318193
+CMAC Ica,Caja municipal,2024-06-01,ingenuo,0.4185532674852935
+CMAC Ica,Caja municipal,2024-06-01,arima,0.41802429376747136
+CMAC Ica,Caja municipal,2024-06-01,suavizado,0.42270705181104234
+CMAC Ica,Caja municipal,2024-07-01,ingenuo,0.7624664659534486
+CMAC Ica,Caja municipal,2024-07-01,arima,0.7284509575577736
+CMAC Ica,Caja municipal,2024-07-01,suavizado,0.7190325419715292
+CMAC Ica,Caja municipal,2024-08-01,ingenuo,0.7920495739963543
+CMAC Ica,Caja municipal,2024-08-01,arima,0.811157126056834
+CMAC Ica,Caja municipal,2024-08-01,suavizado,0.8255928498026317
+CMAC Ica,Caja municipal,2024-09-01,ingenuo,0.8647051149683308
+CMAC Ica,Caja municipal,2024-09-01,arima,0.8804682895636117
+CMAC Ica,Caja municipal,2024-09-01,suavizado,0.9079428512293242
+CMAC Ica,Caja municipal,2024-10-01,ingenuo,0.7657351916657978
+CMAC Ica,Caja municipal,2024-10-01,arima,0.8036171240718764
+CMAC Ica,Caja municipal,2024-10-01,suavizado,0.8279379021473091
+CMAC Ica,Caja municipal,2024-11-01,ingenuo,0.24988120266789604
+CMAC Ica,Caja municipal,2024-11-01,arima,0.3248169209150422
+CMAC Ica,Caja municipal,2024-11-01,suavizado,0.37647126816431814
+CMAC Ica,Caja municipal,2024-12-01,ingenuo,0.1796375916248453
+CMAC Ica,Caja municipal,2024-12-01,arima,0.19576418952621744
+CMAC Ica,Caja municipal,2024-12-01,suavizado,0.21785942074951445
+CMAC Ica,Caja municipal,2025-01-01,ingenuo,0.1939976595056548
+CMAC Ica,Caja municipal,2025-01-01,arima,0.1969637484330291
+CMAC Ica,Caja municipal,2025-01-01,suavizado,0.20196136975000703
+CMAC Ica,Caja municipal,2025-02-01,ingenuo,0.4807528535776882
+CMAC Ica,Caja municipal,2025-02-01,arima,0.44369906058883046
+CMAC Ica,Caja municipal,2025-02-01,suavizado,0.4319585097901986
+CMAC Ica,Caja municipal,2025-03-01,ingenuo,0.3336017235081295
+CMAC Ica,Caja municipal,2025-03-01,arima,0.3646687335880195
+CMAC Ica,Caja municipal,2025-03-01,suavizado,0.3686912740194668
+CMAC Ica,Caja municipal,2025-04-01,ingenuo,0.2818342401542619
+CMAC Ica,Caja municipal,2025-04-01,arima,0.29891478969726126
+CMAC Ica,Caja municipal,2025-04-01,suavizado,0.3130189578569407
+CMAC Ica,Caja municipal,2025-05-01,ingenuo,0.2376269447423819
+CMAC Ica,Caja municipal,2025-05-01,arima,0.2570781960556811
+CMAC Ica,Caja municipal,2025-05-01,suavizado,0.27123519721070294
+CMAC Ica,Caja municipal,2025-06-01,ingenuo,0.37855375644221684
+CMAC Ica,Caja municipal,2025-06-01,arima,0.37922401436956193
+CMAC Ica,Caja municipal,2025-06-01,suavizado,0.38571112069907887
+CMAC Ica,Caja municipal,2025-07-01,ingenuo,0.47562061191691135
+CMAC Ica,Caja municipal,2025-07-01,arima,0.48198507660406104
+CMAC Ica,Caja municipal,2025-07-01,suavizado,0.4860366539317387
+CMAC Ica,Caja municipal,2025-08-01,ingenuo,0.47964018549204557
+CMAC Ica,Caja municipal,2025-08-01,arima,0.4941095330891316
+CMAC Ica,Caja municipal,2025-08-01,suavizado,0.5022127150681067
+CMAC Ica,Caja municipal,2025-09-01,ingenuo,0.5303613732748055
+CMAC Ica,Caja municipal,2025-09-01,arima,0.53983080141479
+CMAC Ica,Caja municipal,2025-09-01,suavizado,0.5479810108956963
+CMAC Ica,Caja municipal,2025-10-01,ingenuo,0.5702218016537121
+CMAC Ica,Caja municipal,2025-10-01,arima,0.5808689154416581
+CMAC Ica,Caja municipal,2025-10-01,suavizado,0.5885702016788837
+CMAC Ica,Caja municipal,2025-11-01,ingenuo,0.34391938425407353
+CMAC Ica,Caja municipal,2025-11-01,arima,0.38350543316975116
+CMAC Ica,Caja municipal,2025-11-01,suavizado,0.4032130925218798
+CMAC Ica,Caja municipal,2025-12-01,ingenuo,0.14542893698536297
+CMAC Ica,Caja municipal,2025-12-01,arima,0.16931829447219116
+CMAC Ica,Caja municipal,2025-12-01,suavizado,0.15183964185241416
+CMAC Ica,Caja municipal,2026-01-01,ingenuo,0.13352426975532486
+CMAC Ica,Caja municipal,2026-01-01,arima,0.13734249047388922
+CMAC Ica,Caja municipal,2026-01-01,suavizado,0.10836918684310737
+CMAC Ica,Caja municipal,2026-02-01,ingenuo,0.21939489426332978
+CMAC Ica,Caja municipal,2026-02-01,arima,0.2111226171148514
+CMAC Ica,Caja municipal,2026-02-01,suavizado,0.17088888322962692
+CMAC Ica,Caja municipal,2026-03-01,ingenuo,0.13772751986433937
+CMAC Ica,Caja municipal,2026-03-01,arima,0.1526674045935376
+CMAC Ica,Caja municipal,2026-03-01,suavizado,0.1158549369870275
+CMAC Ica,Caja municipal,2026-04-01,ingenuo,0.08159664327119327
+CMAC Ica,Caja municipal,2026-04-01,arima,0.09056887329046874
+CMAC Ica,Caja municipal,2026-04-01,suavizado,0.061714289857973594
+CMAC Maynas,Caja municipal,2023-01-01,ingenuo,0.39533139088234187
+CMAC Maynas,Caja municipal,2023-01-01,arima,0.47437529728129996
+CMAC Maynas,Caja municipal,2023-01-01,suavizado,0.43376994177328615
+CMAC Maynas,Caja municipal,2023-02-01,ingenuo,0.39848694425239817
+CMAC Maynas,Caja municipal,2023-02-01,arima,0.3975209554110313
+CMAC Maynas,Caja municipal,2023-02-01,suavizado,0.30837285172095513
+CMAC Maynas,Caja municipal,2023-03-01,ingenuo,0.8525347193048285
+CMAC Maynas,Caja municipal,2023-03-01,arima,0.7519489907467554
+CMAC Maynas,Caja municipal,2023-03-01,suavizado,0.7383793277773162
+CMAC Maynas,Caja municipal,2023-04-01,ingenuo,0.8152037840993227
+CMAC Maynas,Caja municipal,2023-04-01,arima,0.8651401731756568
+CMAC Maynas,Caja municipal,2023-04-01,suavizado,0.7228416628974154
+CMAC Maynas,Caja municipal,2023-05-01,ingenuo,0.5483873306346
+CMAC Maynas,Caja municipal,2023-05-01,arima,0.586086882011896
+CMAC Maynas,Caja municipal,2023-05-01,suavizado,0.43322826453233
+CMAC Maynas,Caja municipal,2023-06-01,ingenuo,1.2884959536921208
+CMAC Maynas,Caja municipal,2023-06-01,arima,1.1422586243395185
+CMAC Maynas,Caja municipal,2023-06-01,suavizado,0.8895411113380014
+CMAC Maynas,Caja municipal,2023-07-01,ingenuo,0.5313040719643878
+CMAC Maynas,Caja municipal,2023-07-01,arima,0.6907810274370257
+CMAC Maynas,Caja municipal,2023-07-01,suavizado,0.5091134757504175
+CMAC Maynas,Caja municipal,2023-08-01,ingenuo,0.6628966638170318
+CMAC Maynas,Caja municipal,2023-08-01,arima,0.6463561837498158
+CMAC Maynas,Caja municipal,2023-08-01,suavizado,0.4681448708132174
+CMAC Maynas,Caja municipal,2023-09-01,ingenuo,0.41638058645471493
+CMAC Maynas,Caja municipal,2023-09-01,arima,0.4780311432126461
+CMAC Maynas,Caja municipal,2023-09-01,suavizado,0.4724679578401787
+CMAC Maynas,Caja municipal,2023-10-01,ingenuo,0.7552013812485763
+CMAC Maynas,Caja municipal,2023-10-01,arima,0.7051299029601908
+CMAC Maynas,Caja municipal,2023-10-01,suavizado,0.6287075022967402
+CMAC Maynas,Caja municipal,2023-11-01,ingenuo,0.7629535958065882
+CMAC Maynas,Caja municipal,2023-11-01,arima,0.7674956301163839
+CMAC Maynas,Caja municipal,2023-11-01,suavizado,0.5985419881880336
+CMAC Maynas,Caja municipal,2023-12-01,ingenuo,0.9818848267456127
+CMAC Maynas,Caja municipal,2023-12-01,arima,0.9560542725689022
+CMAC Maynas,Caja municipal,2023-12-01,suavizado,0.7520575123416909
+CMAC Maynas,Caja municipal,2024-01-01,ingenuo,1.1772073026957948
+CMAC Maynas,Caja municipal,2024-01-01,arima,1.1829566219586125
+CMAC Maynas,Caja municipal,2024-01-01,suavizado,1.0218071828717241
+CMAC Maynas,Caja municipal,2024-02-01,ingenuo,1.4606582349167319
+CMAC Maynas,Caja municipal,2024-02-01,arima,1.4520681307062784
+CMAC Maynas,Caja municipal,2024-02-01,suavizado,1.3461069622974684
+CMAC Maynas,Caja municipal,2024-03-01,ingenuo,0.10740985108189675
+CMAC Maynas,Caja municipal,2024-03-01,arima,0.23072888512264633
+CMAC Maynas,Caja municipal,2024-03-01,suavizado,0.24360368326126056
+CMAC Maynas,Caja municipal,2024-04-01,ingenuo,0.13790738606675154
+CMAC Maynas,Caja municipal,2024-04-01,arima,0.13502275014370704
+CMAC Maynas,Caja municipal,2024-04-01,suavizado,0.4638593556419493
+CMAC Maynas,Caja municipal,2024-05-01,ingenuo,0.17267887183724953
+CMAC Maynas,Caja municipal,2024-05-01,arima,0.16516506773061193
+CMAC Maynas,Caja municipal,2024-05-01,suavizado,0.6523374898119497
+CMAC Maynas,Caja municipal,2024-06-01,ingenuo,0.30181943224246793
+CMAC Maynas,Caja municipal,2024-06-01,arima,0.23832373142583307
+CMAC Maynas,Caja municipal,2024-06-01,suavizado,0.22620455832137173
+CMAC Maynas,Caja municipal,2024-07-01,ingenuo,0.15607500141335576
+CMAC Maynas,Caja municipal,2024-07-01,arima,0.17007939824593699
+CMAC Maynas,Caja municipal,2024-07-01,suavizado,0.1851650465669555
+CMAC Maynas,Caja municipal,2024-08-01,ingenuo,0.1704225909462549
+CMAC Maynas,Caja municipal,2024-08-01,arima,0.17517716909280137
+CMAC Maynas,Caja municipal,2024-08-01,suavizado,0.1847667286108526
+CMAC Maynas,Caja municipal,2024-09-01,ingenuo,0.3710200716891512
+CMAC Maynas,Caja municipal,2024-09-01,arima,0.3503725934491608
+CMAC Maynas,Caja municipal,2024-09-01,suavizado,0.15961180151483312
+CMAC Maynas,Caja municipal,2024-10-01,ingenuo,0.41485666730038534
+CMAC Maynas,Caja municipal,2024-10-01,arima,0.4170658598489734
+CMAC Maynas,Caja municipal,2024-10-01,suavizado,0.24191338545822472
+CMAC Maynas,Caja municipal,2024-11-01,ingenuo,0.3695024426793066
+CMAC Maynas,Caja municipal,2024-11-01,arima,0.38943438385631374
+CMAC Maynas,Caja municipal,2024-11-01,suavizado,0.3318088657056997
+CMAC Maynas,Caja municipal,2024-12-01,ingenuo,0.47510783867402484
+CMAC Maynas,Caja municipal,2024-12-01,arima,0.46219722795716933
+CMAC Maynas,Caja municipal,2024-12-01,suavizado,0.5269963488576792
+CMAC Maynas,Caja municipal,2025-01-01,ingenuo,0.5960238263348815
+CMAC Maynas,Caja municipal,2025-01-01,arima,0.5956943030394335
+CMAC Maynas,Caja municipal,2025-01-01,suavizado,0.6884480556388443
+CMAC Maynas,Caja municipal,2025-02-01,ingenuo,0.763017624972826
+CMAC Maynas,Caja municipal,2025-02-01,arima,0.7524541830986694
+CMAC Maynas,Caja municipal,2025-02-01,suavizado,0.8741497229744288
+CMAC Maynas,Caja municipal,2025-03-01,ingenuo,1.302182853034516
+CMAC Maynas,Caja municipal,2025-03-01,arima,1.2310378559944073
+CMAC Maynas,Caja municipal,2025-03-01,suavizado,1.3517098008325854
+CMAC Maynas,Caja municipal,2025-04-01,ingenuo,0.9472171694562753
+CMAC Maynas,Caja municipal,2025-04-01,arima,1.035671019807564
+CMAC Maynas,Caja municipal,2025-04-01,suavizado,1.2287404899646976
+CMAC Maynas,Caja municipal,2025-05-01,ingenuo,0.1112289329567832
+CMAC Maynas,Caja municipal,2025-05-01,arima,0.14687742646654378
+CMAC Maynas,Caja municipal,2025-05-01,suavizado,0.32120769037284774
+CMAC Maynas,Caja municipal,2025-06-01,ingenuo,0.2995841129634081
+CMAC Maynas,Caja municipal,2025-06-01,arima,0.2770855598344175
+CMAC Maynas,Caja municipal,2025-06-01,suavizado,0.2605235496203037
+CMAC Maynas,Caja municipal,2025-07-01,ingenuo,0.1697944400034054
+CMAC Maynas,Caja municipal,2025-07-01,arima,0.15744741315125518
+CMAC Maynas,Caja municipal,2025-07-01,suavizado,0.18771739212853836
+CMAC Maynas,Caja municipal,2025-08-01,ingenuo,0.23335285737082087
+CMAC Maynas,Caja municipal,2025-08-01,arima,0.22659615385216578
+CMAC Maynas,Caja municipal,2025-08-01,suavizado,0.16789730335275918
+CMAC Maynas,Caja municipal,2025-09-01,ingenuo,0.17613875888128275
+CMAC Maynas,Caja municipal,2025-09-01,arima,0.17362155290029335
+CMAC Maynas,Caja municipal,2025-09-01,suavizado,0.17320365728249212
+CMAC Maynas,Caja municipal,2025-10-01,ingenuo,0.18725661813807518
+CMAC Maynas,Caja municipal,2025-10-01,arima,0.18757952937690625
+CMAC Maynas,Caja municipal,2025-10-01,suavizado,0.18704694880121941
+CMAC Maynas,Caja municipal,2025-11-01,ingenuo,0.20942907336214014
+CMAC Maynas,Caja municipal,2025-11-01,arima,0.2093155359353469
+CMAC Maynas,Caja municipal,2025-11-01,suavizado,0.218418723265193
+CMAC Maynas,Caja municipal,2025-12-01,ingenuo,0.4994634741932111
+CMAC Maynas,Caja municipal,2025-12-01,arima,0.428907212007512
+CMAC Maynas,Caja municipal,2025-12-01,suavizado,0.4551765944823834
+CMAC Maynas,Caja municipal,2026-01-01,ingenuo,0.26366314668874846
+CMAC Maynas,Caja municipal,2026-01-01,arima,0.19493200179694803
+CMAC Maynas,Caja municipal,2026-01-01,suavizado,0.15901943241972086
+CMAC Maynas,Caja municipal,2026-02-01,ingenuo,0.17397167258395196
+CMAC Maynas,Caja municipal,2026-02-01,arima,0.1871980174560468
+CMAC Maynas,Caja municipal,2026-02-01,suavizado,0.170700688142011
+CMAC Maynas,Caja municipal,2026-03-01,ingenuo,0.20428217387095002
+CMAC Maynas,Caja municipal,2026-03-01,arima,0.1991896227556683
+CMAC Maynas,Caja municipal,2026-03-01,suavizado,0.1874863840204668
+CMAC Maynas,Caja municipal,2026-04-01,ingenuo,0.32779765569743385
+CMAC Maynas,Caja municipal,2026-04-01,arima,0.29589056312019785
+CMAC Maynas,Caja municipal,2026-04-01,suavizado,0.24992244655194393
+CMAC Paita,Caja municipal,2023-01-01,ingenuo,1.1631382325143382
+CMAC Paita,Caja municipal,2023-01-01,arima,1.1640159452379286
+CMAC Paita,Caja municipal,2023-01-01,suavizado,2.454720245452871
+CMAC Paita,Caja municipal,2023-02-01,ingenuo,1.1194476861574263
+CMAC Paita,Caja municipal,2023-02-01,arima,1.123112598814953
+CMAC Paita,Caja municipal,2023-02-01,suavizado,1.5826128793993082
+CMAC Paita,Caja municipal,2023-03-01,ingenuo,1.2328212200950681
+CMAC Paita,Caja municipal,2023-03-01,arima,1.2348948585766644
+CMAC Paita,Caja municipal,2023-03-01,suavizado,1.673102330115092
+CMAC Paita,Caja municipal,2023-04-01,ingenuo,1.2937864646084607
+CMAC Paita,Caja municipal,2023-04-01,arima,1.2965751489787534
+CMAC Paita,Caja municipal,2023-04-01,suavizado,1.7161157063862313
+CMAC Paita,Caja municipal,2023-05-01,ingenuo,1.2849421479523808
+CMAC Paita,Caja municipal,2023-05-01,arima,1.287202670645769
+CMAC Paita,Caja municipal,2023-05-01,suavizado,1.685488540007446
+CMAC Paita,Caja municipal,2023-06-01,ingenuo,1.1257989268422182
+CMAC Paita,Caja municipal,2023-06-01,arima,1.127256840990578
+CMAC Paita,Caja municipal,2023-06-01,suavizado,1.2918414462796493
+CMAC Paita,Caja municipal,2023-07-01,ingenuo,1.068616559609903
+CMAC Paita,Caja municipal,2023-07-01,arima,1.068829867276253
+CMAC Paita,Caja municipal,2023-07-01,suavizado,1.0569596779593395
+CMAC Paita,Caja municipal,2023-08-01,ingenuo,1.230784498689813
+CMAC Paita,Caja municipal,2023-08-01,arima,1.2307845073643862
+CMAC Paita,Caja municipal,2023-08-01,suavizado,1.089030335232908
+CMAC Paita,Caja municipal,2023-09-01,ingenuo,1.3151286740945227
+CMAC Paita,Caja municipal,2023-09-01,arima,1.314981123037932
+CMAC Paita,Caja municipal,2023-09-01,suavizado,1.1014036909699771
+CMAC Paita,Caja municipal,2023-10-01,ingenuo,1.7532098919198384
+CMAC Paita,Caja municipal,2023-10-01,arima,1.7550861697539106
+CMAC Paita,Caja municipal,2023-10-01,suavizado,1.4623282107883435
+CMAC Paita,Caja municipal,2023-11-01,ingenuo,1.9301947858461623
+CMAC Paita,Caja municipal,2023-11-01,arima,1.9300401696282214
+CMAC Paita,Caja municipal,2023-11-01,suavizado,1.646917733244926
+CMAC Paita,Caja municipal,2023-12-01,ingenuo,1.9111529778969902
+CMAC Paita,Caja municipal,2023-12-01,arima,1.931592862750733
+CMAC Paita,Caja municipal,2023-12-01,suavizado,2.268785329615856
+CMAC Paita,Caja municipal,2024-01-01,ingenuo,1.224646904036768
+CMAC Paita,Caja municipal,2024-01-01,arima,1.2636939919235672
+CMAC Paita,Caja municipal,2024-01-01,suavizado,1.6469381195120365
+CMAC Paita,Caja municipal,2024-02-01,ingenuo,1.4249918748366799
+CMAC Paita,Caja municipal,2024-02-01,arima,1.4369211438680265
+CMAC Paita,Caja municipal,2024-02-01,suavizado,1.7983105439636404
+CMAC Paita,Caja municipal,2024-03-01,ingenuo,1.2278431868824278
+CMAC Paita,Caja municipal,2024-03-01,arima,1.236629332572692
+CMAC Paita,Caja municipal,2024-03-01,suavizado,1.4828393833445956
+CMAC Paita,Caja municipal,2024-04-01,ingenuo,1.7905598644955054
+CMAC Paita,Caja municipal,2024-04-01,arima,1.7919231478884967
+CMAC Paita,Caja municipal,2024-04-01,suavizado,2.0062672805103983
+CMAC Paita,Caja municipal,2024-05-01,ingenuo,2.871471143984072
+CMAC Paita,Caja municipal,2024-05-01,arima,2.8548165979966598
+CMAC Paita,Caja municipal,2024-05-01,suavizado,3.1551600148184598
+CMAC Paita,Caja municipal,2024-06-01,ingenuo,2.9241065615570783
+CMAC Paita,Caja municipal,2024-06-01,arima,2.934762652194017
+CMAC Paita,Caja municipal,2024-06-01,suavizado,3.2425928581335186
+CMAC Paita,Caja municipal,2024-07-01,ingenuo,2.117704557523137
+CMAC Paita,Caja municipal,2024-07-01,arima,2.143946176713927
+CMAC Paita,Caja municipal,2024-07-01,suavizado,2.433368126269116
+CMAC Paita,Caja municipal,2024-08-01,ingenuo,0.813278385489815
+CMAC Paita,Caja municipal,2024-08-01,arima,0.8132949426698062
+CMAC Paita,Caja municipal,2024-08-01,suavizado,0.7679673226420368
+CMAC Paita,Caja municipal,2024-09-01,ingenuo,1.1146668475204249
+CMAC Paita,Caja municipal,2024-09-01,arima,1.1159611577621653
+CMAC Paita,Caja municipal,2024-09-01,suavizado,0.9808830461758141
+CMAC Paita,Caja municipal,2024-10-01,ingenuo,1.775865277854255
+CMAC Paita,Caja municipal,2024-10-01,arima,1.7799153226459135
+CMAC Paita,Caja municipal,2024-10-01,suavizado,1.6233357909390536
+CMAC Paita,Caja municipal,2024-11-01,ingenuo,2.531524062891224
+CMAC Paita,Caja municipal,2024-11-01,arima,2.5348157066996406
+CMAC Paita,Caja municipal,2024-11-01,suavizado,2.3754388082143927
+CMAC Paita,Caja municipal,2024-12-01,ingenuo,1.068430716724652
+CMAC Paita,Caja municipal,2024-12-01,arima,1.0569724045126536
+CMAC Paita,Caja municipal,2024-12-01,suavizado,0.8643437084094435
+CMAC Paita,Caja municipal,2025-01-01,ingenuo,1.1401640287340975
+CMAC Paita,Caja municipal,2025-01-01,arima,1.138154705635176
+CMAC Paita,Caja municipal,2025-01-01,suavizado,0.9333829036002349
+CMAC Paita,Caja municipal,2025-02-01,ingenuo,0.9603801443055385
+CMAC Paita,Caja municipal,2025-02-01,arima,0.9564652738063012
+CMAC Paita,Caja municipal,2025-02-01,suavizado,0.7468322638453015
+CMAC Paita,Caja municipal,2025-03-01,ingenuo,0.7399036201162907
+CMAC Paita,Caja municipal,2025-03-01,arima,0.7354326523498053
+CMAC Paita,Caja municipal,2025-03-01,suavizado,0.5196956336216255
+CMAC Paita,Caja municipal,2025-04-01,ingenuo,0.4649522795363416
+CMAC Paita,Caja municipal,2025-04-01,arima,0.4599795816304895
+CMAC Paita,Caja municipal,2025-04-01,suavizado,0.23832828224738792
+CMAC Paita,Caja municipal,2025-05-01,ingenuo,0.10474347825054882
+CMAC Paita,Caja municipal,2025-05-01,arima,0.10089661130563184
+CMAC Paita,Caja municipal,2025-05-01,suavizado,0.15043517439470389
+CMAC Paita,Caja municipal,2025-06-01,ingenuo,0.2543124433924501
+CMAC Paita,Caja municipal,2025-06-01,arima,0.2538552967615016
+CMAC Paita,Caja municipal,2025-06-01,suavizado,0.29949773773827637
+CMAC Paita,Caja municipal,2025-07-01,ingenuo,0.4109185684824288
+CMAC Paita,Caja municipal,2025-07-01,arima,0.4112633312236727
+CMAC Paita,Caja municipal,2025-07-01,suavizado,0.40063123422594416
+CMAC Paita,Caja municipal,2025-08-01,ingenuo,0.7390120291033228
+CMAC Paita,Caja municipal,2025-08-01,arima,0.7417562227204476
+CMAC Paita,Caja municipal,2025-08-01,suavizado,0.5430968137884099
+CMAC Paita,Caja municipal,2025-09-01,ingenuo,0.6313481103003525
+CMAC Paita,Caja municipal,2025-09-01,arima,0.6298871006685424
+CMAC Paita,Caja municipal,2025-09-01,suavizado,0.5395056185088825
+CMAC Paita,Caja municipal,2025-10-01,ingenuo,0.6835448611052755
+CMAC Paita,Caja municipal,2025-10-01,arima,0.6832328937730704
+CMAC Paita,Caja municipal,2025-10-01,suavizado,0.5486663954487346
+CMAC Paita,Caja municipal,2025-11-01,ingenuo,0.7508738157706185
+CMAC Paita,Caja municipal,2025-11-01,arima,0.7519116889643254
+CMAC Paita,Caja municipal,2025-11-01,suavizado,0.6346312492785122
+CMAC Paita,Caja municipal,2025-12-01,ingenuo,0.7949610849864591
+CMAC Paita,Caja municipal,2025-12-01,arima,0.8068128112981109
+CMAC Paita,Caja municipal,2025-12-01,suavizado,1.0016173167323197
+CMAC Paita,Caja municipal,2026-01-01,ingenuo,0.905943535795331
+CMAC Paita,Caja municipal,2026-01-01,arima,0.9045638510107187
+CMAC Paita,Caja municipal,2026-01-01,suavizado,1.120772253347979
+CMAC Paita,Caja municipal,2026-02-01,ingenuo,1.5505679657421814
+CMAC Paita,Caja municipal,2026-02-01,arima,1.55378759512286
+CMAC Paita,Caja municipal,2026-02-01,suavizado,1.7916937423080286
+CMAC Paita,Caja municipal,2026-03-01,ingenuo,0.8074161879904403
+CMAC Paita,Caja municipal,2026-03-01,arima,0.8014547129666543
+CMAC Paita,Caja municipal,2026-03-01,suavizado,1.000939601009063
+CMAC Paita,Caja municipal,2026-04-01,ingenuo,1.4135669407604832
+CMAC Paita,Caja municipal,2026-04-01,arima,1.4147222220553661
+CMAC Paita,Caja municipal,2026-04-01,suavizado,1.6307781836253399
+CMAC Piura,Caja municipal,2023-01-01,ingenuo,0.41300763842416455
+CMAC Piura,Caja municipal,2023-01-01,arima,0.4257557035362686
+CMAC Piura,Caja municipal,2023-01-01,suavizado,0.4179853471128136
+CMAC Piura,Caja municipal,2023-02-01,ingenuo,0.10503080353233833
+CMAC Piura,Caja municipal,2023-02-01,arima,0.18023834097981725
+CMAC Piura,Caja municipal,2023-02-01,suavizado,0.1031471524562629
+CMAC Piura,Caja municipal,2023-03-01,ingenuo,0.17196600868762868
+CMAC Piura,Caja municipal,2023-03-01,arima,0.1710595494802233
+CMAC Piura,Caja municipal,2023-03-01,suavizado,0.1695308765289075
+CMAC Piura,Caja municipal,2023-04-01,ingenuo,0.2846870761730053
+CMAC Piura,Caja municipal,2023-04-01,arima,0.2865964488032325
+CMAC Piura,Caja municipal,2023-04-01,suavizado,0.28176616665927945
+CMAC Piura,Caja municipal,2023-05-01,ingenuo,0.49123235580863184
+CMAC Piura,Caja municipal,2023-05-01,arima,0.49570669096868364
+CMAC Piura,Caja municipal,2023-05-01,suavizado,0.4882264752190399
+CMAC Piura,Caja municipal,2023-06-01,ingenuo,0.5411395817020622
+CMAC Piura,Caja municipal,2023-06-01,arima,0.5119094666858993
+CMAC Piura,Caja municipal,2023-06-01,suavizado,0.538198336746642
+CMAC Piura,Caja municipal,2023-07-01,ingenuo,0.7024344853935407
+CMAC Piura,Caja municipal,2023-07-01,arima,0.6931405899913129
+CMAC Piura,Caja municipal,2023-07-01,suavizado,0.6999400900016237
+CMAC Piura,Caja municipal,2023-08-01,ingenuo,0.9567358446740313
+CMAC Piura,Caja municipal,2023-08-01,arima,0.9568746003428675
+CMAC Piura,Caja municipal,2023-08-01,suavizado,0.9541454644795145
+CMAC Piura,Caja municipal,2023-09-01,ingenuo,1.029479608803472
+CMAC Piura,Caja municipal,2023-09-01,arima,0.9911040177415341
+CMAC Piura,Caja municipal,2023-09-01,suavizado,1.0269058094131687
+CMAC Piura,Caja municipal,2023-10-01,ingenuo,1.0802599619780253
+CMAC Piura,Caja municipal,2023-10-01,arima,1.0445023549103256
+CMAC Piura,Caja municipal,2023-10-01,suavizado,1.0777143226479289
+CMAC Piura,Caja municipal,2023-11-01,ingenuo,0.794108412941204
+CMAC Piura,Caja municipal,2023-11-01,arima,0.7012124885588523
+CMAC Piura,Caja municipal,2023-11-01,suavizado,0.7913286857580445
+CMAC Piura,Caja municipal,2023-12-01,ingenuo,0.568252625080571
+CMAC Piura,Caja municipal,2023-12-01,arima,0.4813610295387602
+CMAC Piura,Caja municipal,2023-12-01,suavizado,0.56523790578473
+CMAC Piura,Caja municipal,2024-01-01,ingenuo,0.5552503476047436
+CMAC Piura,Caja municipal,2024-01-01,arima,0.5149394676096793
+CMAC Piura,Caja municipal,2024-01-01,suavizado,0.552212712986259
+CMAC Piura,Caja municipal,2024-02-01,ingenuo,0.5690644242259832
+CMAC Piura,Caja municipal,2024-02-01,arima,0.5455337170124945
+CMAC Piura,Caja municipal,2024-02-01,suavizado,0.5660914644453658
+CMAC Piura,Caja municipal,2024-03-01,ingenuo,0.16849510987433844
+CMAC Piura,Caja municipal,2024-03-01,arima,0.1204809589020357
+CMAC Piura,Caja municipal,2024-03-01,suavizado,0.08997225774927475
+CMAC Piura,Caja municipal,2024-04-01,ingenuo,0.24201242053567107
+CMAC Piura,Caja municipal,2024-04-01,arima,0.2620368690198811
+CMAC Piura,Caja municipal,2024-04-01,suavizado,0.23875120659209573
+CMAC Piura,Caja municipal,2024-05-01,ingenuo,0.23933054622181724
+CMAC Piura,Caja municipal,2024-05-01,arima,0.2322500111142555
+CMAC Piura,Caja municipal,2024-05-01,suavizado,0.23621221542101414
+CMAC Piura,Caja municipal,2024-06-01,ingenuo,0.06929186132962369
+CMAC Piura,Caja municipal,2024-06-01,arima,0.05665783910533732
+CMAC Piura,Caja municipal,2024-06-01,suavizado,0.11300738978324502
+CMAC Piura,Caja municipal,2024-07-01,ingenuo,0.1550798612557731
+CMAC Piura,Caja municipal,2024-07-01,arima,0.20529505862822509
+CMAC Piura,Caja municipal,2024-07-01,suavizado,0.269540812823801
+CMAC Piura,Caja municipal,2024-08-01,ingenuo,0.10877810208999221
+CMAC Piura,Caja municipal,2024-08-01,arima,0.1211408063734778
+CMAC Piura,Caja municipal,2024-08-01,suavizado,0.0920239558321434
+CMAC Piura,Caja municipal,2024-09-01,ingenuo,0.18906931466291402
+CMAC Piura,Caja municipal,2024-09-01,arima,0.18881173154302613
+CMAC Piura,Caja municipal,2024-09-01,suavizado,0.14386174446162858
+CMAC Piura,Caja municipal,2024-10-01,ingenuo,0.2902550042957757
+CMAC Piura,Caja municipal,2024-10-01,arima,0.2986688196482546
+CMAC Piura,Caja municipal,2024-10-01,suavizado,0.25549880283705245
+CMAC Piura,Caja municipal,2024-11-01,ingenuo,0.3323350783934738
+CMAC Piura,Caja municipal,2024-11-01,arima,0.3331991347720174
+CMAC Piura,Caja municipal,2024-11-01,suavizado,0.3323594942295684
+CMAC Piura,Caja municipal,2024-12-01,ingenuo,0.31231547349066524
+CMAC Piura,Caja municipal,2024-12-01,arima,0.3130886714273995
+CMAC Piura,Caja municipal,2024-12-01,suavizado,0.35617423547513294
+CMAC Piura,Caja municipal,2025-01-01,ingenuo,0.3358190888144105
+CMAC Piura,Caja municipal,2025-01-01,arima,0.34783505919588925
+CMAC Piura,Caja municipal,2025-01-01,suavizado,0.4108126574299546
+CMAC Piura,Caja municipal,2025-02-01,ingenuo,0.4275449287329674
+CMAC Piura,Caja municipal,2025-02-01,arima,0.45975975497460997
+CMAC Piura,Caja municipal,2025-02-01,suavizado,0.5259451414997608
+CMAC Piura,Caja municipal,2025-03-01,ingenuo,0.7184151039329721
+CMAC Piura,Caja municipal,2025-03-01,arima,0.7669239263082875
+CMAC Piura,Caja municipal,2025-03-01,suavizado,0.8310013177466828
+CMAC Piura,Caja municipal,2025-04-01,ingenuo,0.3713958191012914
+CMAC Piura,Caja municipal,2025-04-01,arima,0.5783062103438009
+CMAC Piura,Caja municipal,2025-04-01,suavizado,0.3698937203533177
+CMAC Piura,Caja municipal,2025-05-01,ingenuo,0.2316964990660567
+CMAC Piura,Caja municipal,2025-05-01,arima,0.23228860373283725
+CMAC Piura,Caja municipal,2025-05-01,suavizado,0.23230451085970127
+CMAC Piura,Caja municipal,2025-06-01,ingenuo,0.45928068727403143
+CMAC Piura,Caja municipal,2025-06-01,arima,0.4600589503802854
+CMAC Piura,Caja municipal,2025-06-01,suavizado,0.4595225161496425
+CMAC Piura,Caja municipal,2025-07-01,ingenuo,0.676824055369603
+CMAC Piura,Caja municipal,2025-07-01,arima,0.6769137106268447
+CMAC Piura,Caja municipal,2025-07-01,suavizado,0.6766423985388611
+CMAC Piura,Caja municipal,2025-08-01,ingenuo,0.8533986991358198
+CMAC Piura,Caja municipal,2025-08-01,arima,0.8529140031612424
+CMAC Piura,Caja municipal,2025-08-01,suavizado,0.8155032816470941
+CMAC Piura,Caja municipal,2025-09-01,ingenuo,1.11143952694748
+CMAC Piura,Caja municipal,2025-09-01,arima,1.1565079476090192
+CMAC Piura,Caja municipal,2025-09-01,suavizado,1.1105029552130032
+CMAC Piura,Caja municipal,2025-10-01,ingenuo,1.22627878419377
+CMAC Piura,Caja municipal,2025-10-01,arima,1.2213517379795478
+CMAC Piura,Caja municipal,2025-10-01,suavizado,1.2252666533151337
+CMAC Piura,Caja municipal,2025-11-01,ingenuo,1.5745289877289572
+CMAC Piura,Caja municipal,2025-11-01,arima,1.5850592708674682
+CMAC Piura,Caja municipal,2025-11-01,suavizado,1.5740669897774513
+CMAC Piura,Caja municipal,2025-12-01,ingenuo,1.2957243584351463
+CMAC Piura,Caja municipal,2025-12-01,arima,1.4159009487356997
+CMAC Piura,Caja municipal,2025-12-01,suavizado,1.413689999309291
+CMAC Piura,Caja municipal,2026-01-01,ingenuo,1.8095115527401322
+CMAC Piura,Caja municipal,2026-01-01,arima,1.8086062283981912
+CMAC Piura,Caja municipal,2026-01-01,suavizado,1.925694222442717
+CMAC Piura,Caja municipal,2026-02-01,ingenuo,2.224166283425692
+CMAC Piura,Caja municipal,2026-02-01,arima,2.2204497423825496
+CMAC Piura,Caja municipal,2026-02-01,suavizado,2.3372003480156
+CMAC Piura,Caja municipal,2026-03-01,ingenuo,2.5022119687311637
+CMAC Piura,Caja municipal,2026-03-01,arima,2.492544484360295
+CMAC Piura,Caja municipal,2026-03-01,suavizado,2.6094354384430196
+CMAC Piura,Caja municipal,2026-04-01,ingenuo,2.534813728421222
+CMAC Piura,Caja municipal,2026-04-01,arima,2.51427059005693
+CMAC Piura,Caja municipal,2026-04-01,suavizado,2.6327739614657997
+CMAC Tacna,Caja municipal,2023-01-01,ingenuo,0.496264510852658
+CMAC Tacna,Caja municipal,2023-01-01,arima,0.5285166806340941
+CMAC Tacna,Caja municipal,2023-01-01,suavizado,0.49930247509910747
+CMAC Tacna,Caja municipal,2023-02-01,ingenuo,0.6952990247680502
+CMAC Tacna,Caja municipal,2023-02-01,arima,0.6961086626291131
+CMAC Tacna,Caja municipal,2023-02-01,suavizado,0.6818744946363774
+CMAC Tacna,Caja municipal,2023-03-01,ingenuo,1.4171416890516044
+CMAC Tacna,Caja municipal,2023-03-01,arima,1.596456099212196
+CMAC Tacna,Caja municipal,2023-03-01,suavizado,1.3820944038412442
+CMAC Tacna,Caja municipal,2023-04-01,ingenuo,1.487727374447757
+CMAC Tacna,Caja municipal,2023-04-01,arima,1.4308400774856131
+CMAC Tacna,Caja municipal,2023-04-01,suavizado,1.452789205264807
+CMAC Tacna,Caja municipal,2023-05-01,ingenuo,0.8622567105815812
+CMAC Tacna,Caja municipal,2023-05-01,arima,0.7168779393040842
+CMAC Tacna,Caja municipal,2023-05-01,suavizado,0.8266757401041188
+CMAC Tacna,Caja municipal,2023-06-01,ingenuo,1.3132243720461965
+CMAC Tacna,Caja municipal,2023-06-01,arima,1.4058975713524882
+CMAC Tacna,Caja municipal,2023-06-01,suavizado,1.2785478845859026
+CMAC Tacna,Caja municipal,2023-07-01,ingenuo,0.5664579946899749
+CMAC Tacna,Caja municipal,2023-07-01,arima,0.46620589962890396
+CMAC Tacna,Caja municipal,2023-07-01,suavizado,0.5461053491112521
+CMAC Tacna,Caja municipal,2023-08-01,ingenuo,0.3045000598742016
+CMAC Tacna,Caja municipal,2023-08-01,arima,0.3154224399437619
+CMAC Tacna,Caja municipal,2023-08-01,suavizado,0.3026170431831418
+CMAC Tacna,Caja municipal,2023-09-01,ingenuo,0.3684931280188266
+CMAC Tacna,Caja municipal,2023-09-01,arima,0.38037682693598046
+CMAC Tacna,Caja municipal,2023-09-01,suavizado,0.35614670258639186
+CMAC Tacna,Caja municipal,2023-10-01,ingenuo,0.30850638499373595
+CMAC Tacna,Caja municipal,2023-10-01,arima,0.31806127553265845
+CMAC Tacna,Caja municipal,2023-10-01,suavizado,0.3083078926908757
+CMAC Tacna,Caja municipal,2023-11-01,ingenuo,0.38004768293694785
+CMAC Tacna,Caja municipal,2023-11-01,arima,0.40268787158549085
+CMAC Tacna,Caja municipal,2023-11-01,suavizado,0.3940332472928674
+CMAC Tacna,Caja municipal,2023-12-01,ingenuo,0.9134820764351094
+CMAC Tacna,Caja municipal,2023-12-01,arima,1.1145540920160502
+CMAC Tacna,Caja municipal,2023-12-01,suavizado,0.8830583665335997
+CMAC Tacna,Caja municipal,2024-01-01,ingenuo,0.5505642540403667
+CMAC Tacna,Caja municipal,2024-01-01,arima,0.4720125195122371
+CMAC Tacna,Caja municipal,2024-01-01,suavizado,0.5191043717705718
+CMAC Tacna,Caja municipal,2024-02-01,ingenuo,0.22777554219106536
+CMAC Tacna,Caja municipal,2024-02-01,arima,0.16153125733930077
+CMAC Tacna,Caja municipal,2024-02-01,suavizado,0.1955390253389234
+CMAC Tacna,Caja municipal,2024-03-01,ingenuo,0.16577177364174359
+CMAC Tacna,Caja municipal,2024-03-01,arima,0.15529999090008703
+CMAC Tacna,Caja municipal,2024-03-01,suavizado,0.15270833682081708
+CMAC Tacna,Caja municipal,2024-04-01,ingenuo,0.27473912841830117
+CMAC Tacna,Caja municipal,2024-04-01,arima,0.2864326767219983
+CMAC Tacna,Caja municipal,2024-04-01,suavizado,0.290738139814778
+CMAC Tacna,Caja municipal,2024-05-01,ingenuo,0.5995047383151443
+CMAC Tacna,Caja municipal,2024-05-01,arima,0.6117150098458858
+CMAC Tacna,Caja municipal,2024-05-01,suavizado,0.6292130010515141
+CMAC Tacna,Caja municipal,2024-06-01,ingenuo,0.8295445181210249
+CMAC Tacna,Caja municipal,2024-06-01,arima,0.8144907504613901
+CMAC Tacna,Caja municipal,2024-06-01,suavizado,0.8488773070223585
+CMAC Tacna,Caja municipal,2024-07-01,ingenuo,1.1890468182808822
+CMAC Tacna,Caja municipal,2024-07-01,arima,1.1977151519696798
+CMAC Tacna,Caja municipal,2024-07-01,suavizado,1.2131467595051584
+CMAC Tacna,Caja municipal,2024-08-01,ingenuo,1.6189553779290964
+CMAC Tacna,Caja municipal,2024-08-01,arima,1.6472667399225072
+CMAC Tacna,Caja municipal,2024-08-01,suavizado,1.6454045179779744
+CMAC Tacna,Caja municipal,2024-09-01,ingenuo,1.458031565761405
+CMAC Tacna,Caja municipal,2024-09-01,arima,1.3827028654789608
+CMAC Tacna,Caja municipal,2024-09-01,suavizado,1.4815472921349206
+CMAC Tacna,Caja municipal,2024-10-01,ingenuo,1.1310101452132726
+CMAC Tacna,Caja municipal,2024-10-01,arima,1.0373630748470244
+CMAC Tacna,Caja municipal,2024-10-01,suavizado,1.151733254579428
+CMAC Tacna,Caja municipal,2024-11-01,ingenuo,0.3655703457019177
+CMAC Tacna,Caja municipal,2024-11-01,arima,0.22376972000195897
+CMAC Tacna,Caja municipal,2024-11-01,suavizado,0.38322924899050087
+CMAC Tacna,Caja municipal,2024-12-01,ingenuo,0.2700511976406081
+CMAC Tacna,Caja municipal,2024-12-01,arima,0.34324342755539483
+CMAC Tacna,Caja municipal,2024-12-01,suavizado,0.2629998876810203
+CMAC Tacna,Caja municipal,2025-01-01,ingenuo,0.2265887071266913
+CMAC Tacna,Caja municipal,2025-01-01,arima,0.24186576501022028
+CMAC Tacna,Caja municipal,2025-01-01,suavizado,0.23728903915338448
+CMAC Tacna,Caja municipal,2025-02-01,ingenuo,0.5304268839497679
+CMAC Tacna,Caja municipal,2025-02-01,arima,0.5768800946661257
+CMAC Tacna,Caja municipal,2025-02-01,suavizado,0.5455273284537556
+CMAC Tacna,Caja municipal,2025-03-01,ingenuo,0.5862849561539086
+CMAC Tacna,Caja municipal,2025-03-01,arima,0.5580730965819134
+CMAC Tacna,Caja municipal,2025-03-01,suavizado,0.6004522160766284
+CMAC Tacna,Caja municipal,2025-04-01,ingenuo,0.7049127619828894
+CMAC Tacna,Caja municipal,2025-04-01,arima,0.6838441813144808
+CMAC Tacna,Caja municipal,2025-04-01,suavizado,0.7182697382829758
+CMAC Tacna,Caja municipal,2025-05-01,ingenuo,0.9044823197365327
+CMAC Tacna,Caja municipal,2025-05-01,arima,0.8962809452931637
+CMAC Tacna,Caja municipal,2025-05-01,suavizado,0.917176172841895
+CMAC Tacna,Caja municipal,2025-06-01,ingenuo,0.7852085345258221
+CMAC Tacna,Caja municipal,2025-06-01,arima,0.7308933444615718
+CMAC Tacna,Caja municipal,2025-06-01,suavizado,0.7956290385026833
+CMAC Tacna,Caja municipal,2025-07-01,ingenuo,1.0636036341135018
+CMAC Tacna,Caja municipal,2025-07-01,arima,1.06475212520066
+CMAC Tacna,Caja municipal,2025-07-01,suavizado,1.0746928328428478
+CMAC Tacna,Caja municipal,2025-08-01,ingenuo,0.9745979767374253
+CMAC Tacna,Caja municipal,2025-08-01,arima,0.9181371482617727
+CMAC Tacna,Caja municipal,2025-08-01,suavizado,0.9848801671088682
+CMAC Tacna,Caja municipal,2025-09-01,ingenuo,0.7569317695281375
+CMAC Tacna,Caja municipal,2025-09-01,arima,0.6855283499129826
+CMAC Tacna,Caja municipal,2025-09-01,suavizado,0.7664116523195971
+CMAC Tacna,Caja municipal,2025-10-01,ingenuo,0.6431831515395147
+CMAC Tacna,Caja municipal,2025-10-01,arima,0.5946299300006577
+CMAC Tacna,Caja municipal,2025-10-01,suavizado,0.6520316730483207
+CMAC Tacna,Caja municipal,2025-11-01,ingenuo,0.6750223333307761
+CMAC Tacna,Caja municipal,2025-11-01,arima,0.6536056164169106
+CMAC Tacna,Caja municipal,2025-11-01,suavizado,0.6833791469421979
+CMAC Tacna,Caja municipal,2025-12-01,ingenuo,0.21035240282600798
+CMAC Tacna,Caja municipal,2025-12-01,arima,0.22855507322603597
+CMAC Tacna,Caja municipal,2025-12-01,suavizado,0.21338863103961359
+CMAC Tacna,Caja municipal,2026-01-01,ingenuo,0.3640917023865972
+CMAC Tacna,Caja municipal,2026-01-01,arima,0.3771250163902624
+CMAC Tacna,Caja municipal,2026-01-01,suavizado,0.37059869807184515
+CMAC Tacna,Caja municipal,2026-02-01,ingenuo,0.556812006467326
+CMAC Tacna,Caja municipal,2026-02-01,arima,0.565960880094586
+CMAC Tacna,Caja municipal,2026-02-01,suavizado,0.5637498130009498
+CMAC Tacna,Caja municipal,2026-03-01,ingenuo,0.6699185227198449
+CMAC Tacna,Caja municipal,2026-03-01,arima,0.6560143518079201
+CMAC Tacna,Caja municipal,2026-03-01,suavizado,0.6764943310353203
+CMAC Tacna,Caja municipal,2026-04-01,ingenuo,0.7089879660701185
+CMAC Tacna,Caja municipal,2026-04-01,arima,0.6829093386806048
+CMAC Tacna,Caja municipal,2026-04-01,suavizado,0.7152008896348887
+CMAC Trujillo,Caja municipal,2023-01-01,ingenuo,0.2634835258361902
+CMAC Trujillo,Caja municipal,2023-01-01,arima,0.2560404597948341
+CMAC Trujillo,Caja municipal,2023-01-01,suavizado,0.3032535454928181
+CMAC Trujillo,Caja municipal,2023-02-01,ingenuo,0.4545808751560747
+CMAC Trujillo,Caja municipal,2023-02-01,arima,0.45437626151261856
+CMAC Trujillo,Caja municipal,2023-02-01,suavizado,0.4786872694136184
+CMAC Trujillo,Caja municipal,2023-03-01,ingenuo,0.710931552040193
+CMAC Trujillo,Caja municipal,2023-03-01,arima,0.7092524416138956
+CMAC Trujillo,Caja municipal,2023-03-01,suavizado,0.7236347459384032
+CMAC Trujillo,Caja municipal,2023-04-01,ingenuo,1.1046338566695646
+CMAC Trujillo,Caja municipal,2023-04-01,arima,1.1453052878892735
+CMAC Trujillo,Caja municipal,2023-04-01,suavizado,1.1746188084390825
+CMAC Trujillo,Caja municipal,2023-05-01,ingenuo,1.2074822058378052
+CMAC Trujillo,Caja municipal,2023-05-01,arima,1.143005525250118
+CMAC Trujillo,Caja municipal,2023-05-01,suavizado,1.1485446572646785
+CMAC Trujillo,Caja municipal,2023-06-01,ingenuo,1.0854237791001282
+CMAC Trujillo,Caja municipal,2023-06-01,arima,0.9461689094015776
+CMAC Trujillo,Caja municipal,2023-06-01,suavizado,0.838868547842449
+CMAC Trujillo,Caja municipal,2023-07-01,ingenuo,0.7274438242115334
+CMAC Trujillo,Caja municipal,2023-07-01,arima,0.4626687878483242
+CMAC Trujillo,Caja municipal,2023-07-01,suavizado,0.1837870170917982
+CMAC Trujillo,Caja municipal,2023-08-01,ingenuo,0.7520895178731735
+CMAC Trujillo,Caja municipal,2023-08-01,arima,0.6658519261230275
+CMAC Trujillo,Caja municipal,2023-08-01,suavizado,0.3425661451128841
+CMAC Trujillo,Caja municipal,2023-09-01,ingenuo,0.5369833644803848
+CMAC Trujillo,Caja municipal,2023-09-01,arima,0.3328033705466167
+CMAC Trujillo,Caja municipal,2023-09-01,suavizado,0.19042618844726325
+CMAC Trujillo,Caja municipal,2023-10-01,ingenuo,0.5527235653810815
+CMAC Trujillo,Caja municipal,2023-10-01,arima,0.48636774818937073
+CMAC Trujillo,Caja municipal,2023-10-01,suavizado,0.31876030174217246
+CMAC Trujillo,Caja municipal,2023-11-01,ingenuo,0.9028239538469132
+CMAC Trujillo,Caja municipal,2023-11-01,arima,0.9502190711766879
+CMAC Trujillo,Caja municipal,2023-11-01,suavizado,0.7413336283545945
+CMAC Trujillo,Caja municipal,2023-12-01,ingenuo,1.2317278081068583
+CMAC Trujillo,Caja municipal,2023-12-01,arima,1.2085389929192292
+CMAC Trujillo,Caja municipal,2023-12-01,suavizado,1.1128295997223852
+CMAC Trujillo,Caja municipal,2024-01-01,ingenuo,1.2589814210090549
+CMAC Trujillo,Caja municipal,2024-01-01,arima,1.0853390493658208
+CMAC Trujillo,Caja municipal,2024-01-01,suavizado,0.9589852186306885
+CMAC Trujillo,Caja municipal,2024-02-01,ingenuo,1.3641978841402285
+CMAC Trujillo,Caja municipal,2024-02-01,arima,1.2318124877098962
+CMAC Trujillo,Caja municipal,2024-02-01,suavizado,1.0307675854489802
+CMAC Trujillo,Caja municipal,2024-03-01,ingenuo,1.2219381179523898
+CMAC Trujillo,Caja municipal,2024-03-01,arima,0.971040054109845
+CMAC Trujillo,Caja municipal,2024-03-01,suavizado,0.7038184071971149
+CMAC Trujillo,Caja municipal,2024-04-01,ingenuo,0.9459300900527493
+CMAC Trujillo,Caja municipal,2024-04-01,arima,0.6351793023991089
+CMAC Trujillo,Caja municipal,2024-04-01,suavizado,0.24695418882690992
+CMAC Trujillo,Caja municipal,2024-05-01,ingenuo,0.7589209724796708
+CMAC Trujillo,Caja municipal,2024-05-01,arima,0.5373214113766581
+CMAC Trujillo,Caja municipal,2024-05-01,suavizado,0.18083207919160849
+CMAC Trujillo,Caja municipal,2024-06-01,ingenuo,0.3534797387828208
+CMAC Trujillo,Caja municipal,2024-06-01,arima,0.16091334871627053
+CMAC Trujillo,Caja municipal,2024-06-01,suavizado,0.567245606412702
+CMAC Trujillo,Caja municipal,2024-07-01,ingenuo,0.3031326199436621
+CMAC Trujillo,Caja municipal,2024-07-01,arima,0.30524715884870385
+CMAC Trujillo,Caja municipal,2024-07-01,suavizado,0.727274590381934
+CMAC Trujillo,Caja municipal,2024-08-01,ingenuo,0.4316660995635087
+CMAC Trujillo,Caja municipal,2024-08-01,arima,0.5576317489779962
+CMAC Trujillo,Caja municipal,2024-08-01,suavizado,0.9088700901479528
+CMAC Trujillo,Caja municipal,2024-09-01,ingenuo,0.6332051685323942
+CMAC Trujillo,Caja municipal,2024-09-01,arima,0.6578068499592048
+CMAC Trujillo,Caja municipal,2024-09-01,suavizado,0.883974097479484
+CMAC Trujillo,Caja municipal,2024-10-01,ingenuo,0.7617755124994948
+CMAC Trujillo,Caja municipal,2024-10-01,arima,0.713443757412669
+CMAC Trujillo,Caja municipal,2024-10-01,suavizado,0.8064800826815981
+CMAC Trujillo,Caja municipal,2024-11-01,ingenuo,0.9390626579767968
+CMAC Trujillo,Caja municipal,2024-11-01,arima,0.9065921337233934
+CMAC Trujillo,Caja municipal,2024-11-01,suavizado,0.9175959431389934
+CMAC Trujillo,Caja municipal,2024-12-01,ingenuo,0.38510018671859125
+CMAC Trujillo,Caja municipal,2024-12-01,arima,0.14823315734552237
+CMAC Trujillo,Caja municipal,2024-12-01,suavizado,0.2761213719255107
+CMAC Trujillo,Caja municipal,2025-01-01,ingenuo,0.3916448602272468
+CMAC Trujillo,Caja municipal,2025-01-01,arima,0.3297314003976221
+CMAC Trujillo,Caja municipal,2025-01-01,suavizado,0.04959666641389108
+CMAC Trujillo,Caja municipal,2025-02-01,ingenuo,0.37715460434353193
+CMAC Trujillo,Caja municipal,2025-02-01,arima,0.30181024754911867
+CMAC Trujillo,Caja municipal,2025-02-01,suavizado,0.11729516091042047
+CMAC Trujillo,Caja municipal,2025-03-01,ingenuo,0.37615032679807897
+CMAC Trujillo,Caja municipal,2025-03-01,arima,0.2844780612147731
+CMAC Trujillo,Caja municipal,2025-03-01,suavizado,0.14611207295736386
+CMAC Trujillo,Caja municipal,2025-04-01,ingenuo,0.4073079934416395
+CMAC Trujillo,Caja municipal,2025-04-01,arima,0.3088001054603084
+CMAC Trujillo,Caja municipal,2025-04-01,suavizado,0.20495753124645985
+CMAC Trujillo,Caja municipal,2025-05-01,ingenuo,0.4853622354984897
+CMAC Trujillo,Caja municipal,2025-05-01,arima,0.4392466635002646
+CMAC Trujillo,Caja municipal,2025-05-01,suavizado,0.36516927077727396
+CMAC Trujillo,Caja municipal,2025-06-01,ingenuo,0.9476256092925744
+CMAC Trujillo,Caja municipal,2025-06-01,arima,1.0198193179697517
+CMAC Trujillo,Caja municipal,2025-06-01,suavizado,0.9036684677563324
+CMAC Trujillo,Caja municipal,2025-07-01,ingenuo,1.3017829853952982
+CMAC Trujillo,Caja municipal,2025-07-01,arima,1.2406937470133934
+CMAC Trujillo,Caja municipal,2025-07-01,suavizado,1.2166138059042135
+CMAC Trujillo,Caja municipal,2025-08-01,ingenuo,1.67839926138909
+CMAC Trujillo,Caja municipal,2025-08-01,arima,1.6134275926833375
+CMAC Trujillo,Caja municipal,2025-08-01,suavizado,1.5523335583528104
+CMAC Trujillo,Caja municipal,2025-09-01,ingenuo,1.791750719836486
+CMAC Trujillo,Caja municipal,2025-09-01,arima,1.5459988207601787
+CMAC Trujillo,Caja municipal,2025-09-01,suavizado,1.4182173775641784
+CMAC Trujillo,Caja municipal,2025-10-01,ingenuo,1.840065452550651
+CMAC Trujillo,Caja municipal,2025-10-01,arima,1.5529616182168275
+CMAC Trujillo,Caja municipal,2025-10-01,suavizado,1.2994199871796823
+CMAC Trujillo,Caja municipal,2025-11-01,ingenuo,1.5100110223815306
+CMAC Trujillo,Caja municipal,2025-11-01,arima,0.9334247678899638
+CMAC Trujillo,Caja municipal,2025-11-01,suavizado,0.5364804553498632
+CMAC Trujillo,Caja municipal,2025-12-01,ingenuo,0.9737200922541063
+CMAC Trujillo,Caja municipal,2025-12-01,arima,0.23957104438195934
+CMAC Trujillo,Caja municipal,2025-12-01,suavizado,0.4481723989714177
+CMAC Trujillo,Caja municipal,2026-01-01,ingenuo,0.8694424259805319
+CMAC Trujillo,Caja municipal,2026-01-01,arima,0.540215728957667
+CMAC Trujillo,Caja municipal,2026-01-01,suavizado,0.09156608075675043
+CMAC Trujillo,Caja municipal,2026-02-01,ingenuo,0.8382726501149173
+CMAC Trujillo,Caja municipal,2026-02-01,arima,0.5872913284954216
+CMAC Trujillo,Caja municipal,2026-02-01,suavizado,0.24430066706444883
+CMAC Trujillo,Caja municipal,2026-03-01,ingenuo,0.7718462923897705
+CMAC Trujillo,Caja municipal,2026-03-01,arima,0.5010432319712183
+CMAC Trujillo,Caja municipal,2026-03-01,suavizado,0.24679605256735085
+CMAC Trujillo,Caja municipal,2026-04-01,ingenuo,0.7497278004569324
+CMAC Trujillo,Caja municipal,2026-04-01,arima,0.5282476483576528
+CMAC Trujillo,Caja municipal,2026-04-01,suavizado,0.30080226021151546
+CRAC Incasur,Caja rural,2023-01-01,ingenuo,1.585404232483002
+CRAC Incasur,Caja rural,2023-01-01,arima,1.664821735759143
+CRAC Incasur,Caja rural,2023-01-01,suavizado,1.443688637340393
+CRAC Incasur,Caja rural,2023-02-01,ingenuo,1.64665832107332
+CRAC Incasur,Caja rural,2023-02-01,arima,1.643410015396204
+CRAC Incasur,Caja rural,2023-02-01,suavizado,1.5466663459687844
+CRAC Incasur,Caja rural,2023-03-01,ingenuo,2.2247928480967554
+CRAC Incasur,Caja rural,2023-03-01,arima,2.1832967556581484
+CRAC Incasur,Caja rural,2023-03-01,suavizado,2.051733603782095
+CRAC Incasur,Caja rural,2023-04-01,ingenuo,2.32061984757545
+CRAC Incasur,Caja rural,2023-04-01,arima,2.2444701174793256
+CRAC Incasur,Caja rural,2023-04-01,suavizado,2.449550673442598
+CRAC Incasur,Caja rural,2023-05-01,ingenuo,4.522445699270448
+CRAC Incasur,Caja rural,2023-05-01,arima,4.409365139182579
+CRAC Incasur,Caja rural,2023-05-01,suavizado,4.908430223935298
+CRAC Incasur,Caja rural,2023-06-01,ingenuo,2.549920664300377
+CRAC Incasur,Caja rural,2023-06-01,arima,2.819412566369079
+CRAC Incasur,Caja rural,2023-06-01,suavizado,3.260908338941644
+CRAC Incasur,Caja rural,2023-07-01,ingenuo,5.02767079317439
+CRAC Incasur,Caja rural,2023-07-01,arima,4.460340905800955
+CRAC Incasur,Caja rural,2023-07-01,suavizado,4.9710947928535125
+CRAC Incasur,Caja rural,2023-08-01,ingenuo,1.6874647479238989
+CRAC Incasur,Caja rural,2023-08-01,arima,2.429359940158238
+CRAC Incasur,Caja rural,2023-08-01,suavizado,2.7840978717351264
+CRAC Incasur,Caja rural,2023-09-01,ingenuo,1.259107846704765
+CRAC Incasur,Caja rural,2023-09-01,arima,1.2690692899023996
+CRAC Incasur,Caja rural,2023-09-01,suavizado,1.1851018744217603
+CRAC Incasur,Caja rural,2023-10-01,ingenuo,1.2803828345587365
+CRAC Incasur,Caja rural,2023-10-01,arima,1.2733784839646585
+CRAC Incasur,Caja rural,2023-10-01,suavizado,1.2154354252841284
+CRAC Incasur,Caja rural,2023-11-01,ingenuo,2.840232689864852
+CRAC Incasur,Caja rural,2023-11-01,arima,2.45956993692227
+CRAC Incasur,Caja rural,2023-11-01,suavizado,2.2744905973062477
+CRAC Incasur,Caja rural,2023-12-01,ingenuo,1.3077237169361007
+CRAC Incasur,Caja rural,2023-12-01,arima,1.558812450371696
+CRAC Incasur,Caja rural,2023-12-01,suavizado,1.4377273257014205
+CRAC Incasur,Caja rural,2024-01-01,ingenuo,1.6888726597928034
+CRAC Incasur,Caja rural,2024-01-01,arima,1.2777382553722239
+CRAC Incasur,Caja rural,2024-01-01,suavizado,1.310289656026202
+CRAC Incasur,Caja rural,2024-02-01,ingenuo,1.410547160674554
+CRAC Incasur,Caja rural,2024-02-01,arima,1.4979854903811185
+CRAC Incasur,Caja rural,2024-02-01,suavizado,1.5926412344601986
+CRAC Incasur,Caja rural,2024-03-01,ingenuo,1.649130575758462
+CRAC Incasur,Caja rural,2024-03-01,arima,1.708572969958407
+CRAC Incasur,Caja rural,2024-03-01,suavizado,1.9009424236817596
+CRAC Incasur,Caja rural,2024-04-01,ingenuo,1.2064813877526053
+CRAC Incasur,Caja rural,2024-04-01,arima,1.2987152536677684
+CRAC Incasur,Caja rural,2024-04-01,suavizado,1.4551041173269639
+CRAC Incasur,Caja rural,2024-05-01,ingenuo,1.2353453742916018
+CRAC Incasur,Caja rural,2024-05-01,arima,1.2323186524585692
+CRAC Incasur,Caja rural,2024-05-01,suavizado,1.2876916372986271
+CRAC Incasur,Caja rural,2024-06-01,ingenuo,2.6047608819231436
+CRAC Incasur,Caja rural,2024-06-01,arima,2.3458958577596016
+CRAC Incasur,Caja rural,2024-06-01,suavizado,2.4567035931720937
+CRAC Incasur,Caja rural,2024-07-01,ingenuo,1.9088294793677714
+CRAC Incasur,Caja rural,2024-07-01,arima,2.0480640923725955
+CRAC Incasur,Caja rural,2024-07-01,suavizado,2.1646081411127893
+CRAC Incasur,Caja rural,2024-08-01,ingenuo,2.8898573535343353
+CRAC Incasur,Caja rural,2024-08-01,arima,2.778906144845236
+CRAC Incasur,Caja rural,2024-08-01,suavizado,2.921064244101391
+CRAC Incasur,Caja rural,2024-09-01,ingenuo,0.7472835658981166
+CRAC Incasur,Caja rural,2024-09-01,arima,1.0622038688264774
+CRAC Incasur,Caja rural,2024-09-01,suavizado,1.2359838470135882
+CRAC Incasur,Caja rural,2024-10-01,ingenuo,0.830106520204351
+CRAC Incasur,Caja rural,2024-10-01,arima,0.8672239061463447
+CRAC Incasur,Caja rural,2024-10-01,suavizado,1.0195309221477997
+CRAC Incasur,Caja rural,2024-11-01,ingenuo,1.8206321528286173
+CRAC Incasur,Caja rural,2024-11-01,arima,1.6839483590703923
+CRAC Incasur,Caja rural,2024-11-01,suavizado,1.7710576626784196
+CRAC Incasur,Caja rural,2024-12-01,ingenuo,0.8392253138480239
+CRAC Incasur,Caja rural,2024-12-01,arima,0.9461476528563662
+CRAC Incasur,Caja rural,2024-12-01,suavizado,1.0427974079563826
+CRAC Incasur,Caja rural,2025-01-01,ingenuo,1.4251845842400643
+CRAC Incasur,Caja rural,2025-01-01,arima,1.3463627223741146
+CRAC Incasur,Caja rural,2025-01-01,suavizado,1.460877221482299
+CRAC Incasur,Caja rural,2025-02-01,ingenuo,1.6559682105169031
+CRAC Incasur,Caja rural,2025-02-01,arima,1.7055178533674482
+CRAC Incasur,Caja rural,2025-02-01,suavizado,1.7725413186429761
+CRAC Incasur,Caja rural,2025-03-01,ingenuo,1.8820393245266072
+CRAC Incasur,Caja rural,2025-03-01,arima,1.930385557307335
+CRAC Incasur,Caja rural,2025-03-01,suavizado,2.011796215544472
+CRAC Incasur,Caja rural,2025-04-01,ingenuo,1.062878007080637
+CRAC Incasur,Caja rural,2025-04-01,arima,1.260099301056384
+CRAC Incasur,Caja rural,2025-04-01,suavizado,1.368644497205308
+CRAC Incasur,Caja rural,2025-05-01,ingenuo,1.2705802797900443
+CRAC Incasur,Caja rural,2025-05-01,arima,1.2895117280081816
+CRAC Incasur,Caja rural,2025-05-01,suavizado,1.3948934253852154
+CRAC Incasur,Caja rural,2025-06-01,ingenuo,1.0946620883923446
+CRAC Incasur,Caja rural,2025-06-01,arima,1.1466681369304448
+CRAC Incasur,Caja rural,2025-06-01,suavizado,1.2122942184838947
+CRAC Incasur,Caja rural,2025-07-01,ingenuo,1.4893824909360152
+CRAC Incasur,Caja rural,2025-07-01,arima,1.4631910323974402
+CRAC Incasur,Caja rural,2025-07-01,suavizado,1.5259117002328726
+CRAC Incasur,Caja rural,2025-08-01,ingenuo,0.3715543263429031
+CRAC Incasur,Caja rural,2025-08-01,arima,0.5873096785748659
+CRAC Incasur,Caja rural,2025-08-01,suavizado,0.6631054154250314
+CRAC Incasur,Caja rural,2025-09-01,ingenuo,0.26098683971591513
+CRAC Incasur,Caja rural,2025-09-01,arima,0.2827169489214822
+CRAC Incasur,Caja rural,2025-09-01,suavizado,0.3543624742006342
+CRAC Incasur,Caja rural,2025-10-01,ingenuo,0.49358670734078114
+CRAC Incasur,Caja rural,2025-10-01,arima,0.4675866234543659
+CRAC Incasur,Caja rural,2025-10-01,suavizado,0.5165036881477443
+CRAC Incasur,Caja rural,2025-11-01,ingenuo,0.2812480984731052
+CRAC Incasur,Caja rural,2025-11-01,arima,0.33061984953634366
+CRAC Incasur,Caja rural,2025-11-01,suavizado,0.3694166848282879
+CRAC Incasur,Caja rural,2025-12-01,ingenuo,0.2720069025711336
+CRAC Incasur,Caja rural,2025-12-01,arima,0.29194987424465985
+CRAC Incasur,Caja rural,2025-12-01,suavizado,0.305604016737875
+CRAC Incasur,Caja rural,2026-01-01,ingenuo,0.354592044275599
+CRAC Incasur,Caja rural,2026-01-01,arima,0.3635344345385527
+CRAC Incasur,Caja rural,2026-01-01,suavizado,0.3499396550676995
+CRAC Incasur,Caja rural,2026-02-01,ingenuo,0.5431892066843232
+CRAC Incasur,Caja rural,2026-02-01,arima,0.5463493457054921
+CRAC Incasur,Caja rural,2026-02-01,suavizado,0.5212717896301986
+CRAC Incasur,Caja rural,2026-03-01,ingenuo,0.8724559194523623
+CRAC Incasur,Caja rural,2026-03-01,arima,0.8512305942344117
+CRAC Incasur,Caja rural,2026-03-01,suavizado,0.8371757567928504
+CRAC Incasur,Caja rural,2026-04-01,ingenuo,0.8257225464992562
+CRAC Incasur,Caja rural,2026-04-01,arima,0.8672085194571356
+CRAC Incasur,Caja rural,2026-04-01,suavizado,0.8210916880633911
+CRAC Los Andes,Caja rural,2023-01-01,ingenuo,1.0268723368537316
+CRAC Los Andes,Caja rural,2023-01-01,arima,1.0268843932994416
+CRAC Los Andes,Caja rural,2023-01-01,suavizado,0.7946524357084263
+CRAC Los Andes,Caja rural,2023-02-01,ingenuo,1.2961491017103868
+CRAC Los Andes,Caja rural,2023-02-01,arima,1.2976471250804964
+CRAC Los Andes,Caja rural,2023-02-01,suavizado,0.9558805171747125
+CRAC Los Andes,Caja rural,2023-03-01,ingenuo,1.4178330767138194
+CRAC Los Andes,Caja rural,2023-03-01,arima,1.4172826525322373
+CRAC Los Andes,Caja rural,2023-03-01,suavizado,1.0654663770484911
+CRAC Los Andes,Caja rural,2023-04-01,ingenuo,2.222656719090411
+CRAC Los Andes,Caja rural,2023-04-01,arima,2.2361115145580985
+CRAC Los Andes,Caja rural,2023-04-01,suavizado,2.0044746603829107
+CRAC Los Andes,Caja rural,2023-05-01,ingenuo,0.5567516431038501
+CRAC Los Andes,Caja rural,2023-05-01,arima,0.5602083564969899
+CRAC Los Andes,Caja rural,2023-05-01,suavizado,0.6620491819348695
+CRAC Los Andes,Caja rural,2023-06-01,ingenuo,1.1316055131483658
+CRAC Los Andes,Caja rural,2023-06-01,arima,1.1503288167578989
+CRAC Los Andes,Caja rural,2023-06-01,suavizado,1.7798420488151938
+CRAC Los Andes,Caja rural,2023-07-01,ingenuo,1.3377552982520446
+CRAC Los Andes,Caja rural,2023-07-01,arima,1.333437056718355
+CRAC Los Andes,Caja rural,2023-07-01,suavizado,1.9960355641561442
+CRAC Los Andes,Caja rural,2023-08-01,ingenuo,1.263022893102743
+CRAC Los Andes,Caja rural,2023-08-01,arima,1.2584922462476495
+CRAC Los Andes,Caja rural,2023-08-01,suavizado,1.7367743524016126
+CRAC Los Andes,Caja rural,2023-09-01,ingenuo,1.215377394654557
+CRAC Los Andes,Caja rural,2023-09-01,arima,1.2090248321380856
+CRAC Los Andes,Caja rural,2023-09-01,suavizado,1.4415318962256256
+CRAC Los Andes,Caja rural,2023-10-01,ingenuo,1.333845505511823
+CRAC Los Andes,Caja rural,2023-10-01,arima,1.3266821691482276
+CRAC Los Andes,Caja rural,2023-10-01,suavizado,1.4531290126240666
+CRAC Los Andes,Caja rural,2023-11-01,ingenuo,2.694606610821628
+CRAC Los Andes,Caja rural,2023-11-01,arima,2.710563409068905
+CRAC Los Andes,Caja rural,2023-11-01,suavizado,2.8846035787978934
+CRAC Los Andes,Caja rural,2023-12-01,ingenuo,2.0301269586425197
+CRAC Los Andes,Caja rural,2023-12-01,arima,2.029299008395027
+CRAC Los Andes,Caja rural,2023-12-01,suavizado,2.167005770695758
+CRAC Los Andes,Caja rural,2024-01-01,ingenuo,1.3752168847936066
+CRAC Los Andes,Caja rural,2024-01-01,arima,1.36719246199364
+CRAC Los Andes,Caja rural,2024-01-01,suavizado,1.2357976611843347
+CRAC Los Andes,Caja rural,2024-02-01,ingenuo,2.2175980954304806
+CRAC Los Andes,Caja rural,2024-02-01,arima,2.223277664285873
+CRAC Los Andes,Caja rural,2024-02-01,suavizado,2.020311770399669
+CRAC Los Andes,Caja rural,2024-03-01,ingenuo,2.524580039426892
+CRAC Los Andes,Caja rural,2024-03-01,arima,2.522287153778924
+CRAC Los Andes,Caja rural,2024-03-01,suavizado,2.3641510261706893
+CRAC Los Andes,Caja rural,2024-04-01,ingenuo,1.375248831404221
+CRAC Los Andes,Caja rural,2024-04-01,arima,1.3558334113219352
+CRAC Los Andes,Caja rural,2024-04-01,suavizado,1.3397444706379724
+CRAC Los Andes,Caja rural,2024-05-01,ingenuo,1.1871282920278823
+CRAC Los Andes,Caja rural,2024-05-01,arima,1.1833160720986144
+CRAC Los Andes,Caja rural,2024-05-01,suavizado,1.15251980350004
+CRAC Los Andes,Caja rural,2024-06-01,ingenuo,0.714077861025307
+CRAC Los Andes,Caja rural,2024-06-01,arima,0.7140007802451143
+CRAC Los Andes,Caja rural,2024-06-01,suavizado,0.7186630160694255
+CRAC Los Andes,Caja rural,2024-07-01,ingenuo,0.936125677548362
+CRAC Los Andes,Caja rural,2024-07-01,arima,0.9361127384981515
+CRAC Los Andes,Caja rural,2024-07-01,suavizado,0.950035751130538
+CRAC Los Andes,Caja rural,2024-08-01,ingenuo,1.4142124854508238
+CRAC Los Andes,Caja rural,2024-08-01,arima,1.424110597269143
+CRAC Los Andes,Caja rural,2024-08-01,suavizado,1.4486084174541907
+CRAC Los Andes,Caja rural,2024-09-01,ingenuo,1.7285606631226262
+CRAC Los Andes,Caja rural,2024-09-01,arima,1.726361745433035
+CRAC Los Andes,Caja rural,2024-09-01,suavizado,1.7629543981317333
+CRAC Los Andes,Caja rural,2024-10-01,ingenuo,2.140931007749591
+CRAC Los Andes,Caja rural,2024-10-01,arima,2.1404249353897766
+CRAC Los Andes,Caja rural,2024-10-01,suavizado,2.17304063492161
+CRAC Los Andes,Caja rural,2024-11-01,ingenuo,1.108984398051084
+CRAC Los Andes,Caja rural,2024-11-01,arima,1.0959198239619343
+CRAC Los Andes,Caja rural,2024-11-01,suavizado,1.1398110389007057
+CRAC Los Andes,Caja rural,2024-12-01,ingenuo,0.5618854876643115
+CRAC Los Andes,Caja rural,2024-12-01,arima,0.5546490184251462
+CRAC Los Andes,Caja rural,2024-12-01,suavizado,0.5786841867233313
+CRAC Los Andes,Caja rural,2025-01-01,ingenuo,0.7380643208756554
+CRAC Los Andes,Caja rural,2025-01-01,arima,0.7418054566613742
+CRAC Los Andes,Caja rural,2025-01-01,suavizado,0.7591775524304222
+CRAC Los Andes,Caja rural,2025-02-01,ingenuo,0.9718503666613673
+CRAC Los Andes,Caja rural,2025-02-01,arima,0.9772457490783566
+CRAC Los Andes,Caja rural,2025-02-01,suavizado,0.9947812056988878
+CRAC Los Andes,Caja rural,2025-03-01,ingenuo,0.6024800498518861
+CRAC Los Andes,Caja rural,2025-03-01,arima,0.6186070108407931
+CRAC Los Andes,Caja rural,2025-03-01,suavizado,0.5936394153886729
+CRAC Los Andes,Caja rural,2025-04-01,ingenuo,0.6044606185917969
+CRAC Los Andes,Caja rural,2025-04-01,arima,0.6044669574019199
+CRAC Los Andes,Caja rural,2025-04-01,suavizado,0.6086771402937057
+CRAC Los Andes,Caja rural,2025-05-01,ingenuo,0.9158701119396406
+CRAC Los Andes,Caja rural,2025-05-01,arima,0.9193598931286809
+CRAC Los Andes,Caja rural,2025-05-01,suavizado,0.928978487697318
+CRAC Los Andes,Caja rural,2025-06-01,ingenuo,0.8634997705066514
+CRAC Los Andes,Caja rural,2025-06-01,arima,0.8614696558004796
+CRAC Los Andes,Caja rural,2025-06-01,suavizado,0.8764695567369566
+CRAC Los Andes,Caja rural,2025-07-01,ingenuo,1.3848693403663093
+CRAC Los Andes,Caja rural,2025-07-01,arima,1.386886111019616
+CRAC Los Andes,Caja rural,2025-07-01,suavizado,1.396432277049251
+CRAC Los Andes,Caja rural,2025-08-01,ingenuo,2.0387202043140746
+CRAC Los Andes,Caja rural,2025-08-01,arima,2.041812182339461
+CRAC Los Andes,Caja rural,2025-08-01,suavizado,2.0529298384516523
+CRAC Los Andes,Caja rural,2025-09-01,ingenuo,0.6471395355959109
+CRAC Los Andes,Caja rural,2025-09-01,arima,0.645138236931035
+CRAC Los Andes,Caja rural,2025-09-01,suavizado,0.5775628271628165
+CRAC Los Andes,Caja rural,2025-10-01,ingenuo,0.28768730480505234
+CRAC Los Andes,Caja rural,2025-10-01,arima,0.2852961440966153
+CRAC Los Andes,Caja rural,2025-10-01,suavizado,0.1816948949564058
+CRAC Los Andes,Caja rural,2025-11-01,ingenuo,0.12464322902444962
+CRAC Los Andes,Caja rural,2025-11-01,arima,0.1246458422196574
+CRAC Los Andes,Caja rural,2025-11-01,suavizado,0.3377019884187285
+CRAC Los Andes,Caja rural,2025-12-01,ingenuo,0.23912177852363778
+CRAC Los Andes,Caja rural,2025-12-01,arima,0.2394105319779518
+CRAC Los Andes,Caja rural,2025-12-01,suavizado,0.49732660593763595
+CRAC Los Andes,Caja rural,2026-01-01,ingenuo,0.3964877755536061
+CRAC Los Andes,Caja rural,2026-01-01,arima,0.3968614942679265
+CRAC Los Andes,Caja rural,2026-01-01,suavizado,0.6387673948124769
+CRAC Los Andes,Caja rural,2026-02-01,ingenuo,0.47473576204264045
+CRAC Los Andes,Caja rural,2026-02-01,arima,0.4742578343476899
+CRAC Los Andes,Caja rural,2026-02-01,suavizado,0.6755584981161281
+CRAC Los Andes,Caja rural,2026-03-01,ingenuo,0.5077279211922132
+CRAC Los Andes,Caja rural,2026-03-01,arima,0.5070803292298205
+CRAC Los Andes,Caja rural,2026-03-01,suavizado,0.6611404989179862
+CRAC Los Andes,Caja rural,2026-04-01,ingenuo,0.49189152384505846
+CRAC Los Andes,Caja rural,2026-04-01,arima,0.49077662712043146
+CRAC Los Andes,Caja rural,2026-04-01,suavizado,0.5977011369686597
+CRAC Prymera,Caja rural,2023-01-01,ingenuo,0.21237862638309934
+CRAC Prymera,Caja rural,2023-01-01,arima,0.19667711154264347
+CRAC Prymera,Caja rural,2023-01-01,suavizado,0.24062379075285042
+CRAC Prymera,Caja rural,2023-02-01,ingenuo,0.45420846581655255
+CRAC Prymera,Caja rural,2023-02-01,arima,0.499373328105612
+CRAC Prymera,Caja rural,2023-02-01,suavizado,0.5667957378669785
+CRAC Prymera,Caja rural,2023-03-01,ingenuo,0.6042610989904237
+CRAC Prymera,Caja rural,2023-03-01,arima,0.595937956961123
+CRAC Prymera,Caja rural,2023-03-01,suavizado,0.712442623283815
+CRAC Prymera,Caja rural,2023-04-01,ingenuo,0.7929042310326334
+CRAC Prymera,Caja rural,2023-04-01,arima,0.766772866353263
+CRAC Prymera,Caja rural,2023-04-01,suavizado,0.8915448858984082
+CRAC Prymera,Caja rural,2023-05-01,ingenuo,1.1901598365506034
+CRAC Prymera,Caja rural,2023-05-01,arima,1.1863958082877029
+CRAC Prymera,Caja rural,2023-05-01,suavizado,1.2861136083161837
+CRAC Prymera,Caja rural,2023-06-01,ingenuo,1.4198361577544205
+CRAC Prymera,Caja rural,2023-06-01,arima,1.3811495761455195
+CRAC Prymera,Caja rural,2023-06-01,suavizado,1.5032668224554706
+CRAC Prymera,Caja rural,2023-07-01,ingenuo,1.8920206497601821
+CRAC Prymera,Caja rural,2023-07-01,arima,1.885143692364083
+CRAC Prymera,Caja rural,2023-07-01,suavizado,1.9722306726409202
+CRAC Prymera,Caja rural,2023-08-01,ingenuo,2.024082193576597
+CRAC Prymera,Caja rural,2023-08-01,arima,1.986780720612618
+CRAC Prymera,Caja rural,2023-08-01,suavizado,2.092923053343351
+CRAC Prymera,Caja rural,2023-09-01,ingenuo,1.9104556989738466
+CRAC Prymera,Caja rural,2023-09-01,arima,1.85138337210892
+CRAC Prymera,Caja rural,2023-09-01,suavizado,1.9628790432437544
+CRAC Prymera,Caja rural,2023-10-01,ingenuo,0.7368655851962004
+CRAC Prymera,Caja rural,2023-10-01,arima,0.551309207644883
+CRAC Prymera,Caja rural,2023-10-01,suavizado,0.7348604626487679
+CRAC Prymera,Caja rural,2023-11-01,ingenuo,0.4732923369526428
+CRAC Prymera,Caja rural,2023-11-01,arima,0.432048967061833
+CRAC Prymera,Caja rural,2023-11-01,suavizado,0.4713629413480784
+CRAC Prymera,Caja rural,2023-12-01,ingenuo,0.45088961049256354
+CRAC Prymera,Caja rural,2023-12-01,arima,0.563545199772055
+CRAC Prymera,Caja rural,2023-12-01,suavizado,0.45268500897053904
+CRAC Prymera,Caja rural,2024-01-01,ingenuo,0.5639124590999893
+CRAC Prymera,Caja rural,2024-01-01,arima,0.5757005086769409
+CRAC Prymera,Caja rural,2024-01-01,suavizado,0.5658039425412195
+CRAC Prymera,Caja rural,2024-02-01,ingenuo,0.20175415141882821
+CRAC Prymera,Caja rural,2024-02-01,arima,0.20350883691845922
+CRAC Prymera,Caja rural,2024-02-01,suavizado,0.20110259297945485
+CRAC Prymera,Caja rural,2024-03-01,ingenuo,0.28609491378342167
+CRAC Prymera,Caja rural,2024-03-01,arima,0.2934725306479932
+CRAC Prymera,Caja rural,2024-03-01,suavizado,0.28503831240669975
+CRAC Prymera,Caja rural,2024-04-01,ingenuo,0.5527584129033686
+CRAC Prymera,Caja rural,2024-04-01,arima,0.5959552621163496
+CRAC Prymera,Caja rural,2024-04-01,suavizado,0.5515254357821743
+CRAC Prymera,Caja rural,2024-05-01,ingenuo,0.7836713533155812
+CRAC Prymera,Caja rural,2024-05-01,arima,0.7886427236259056
+CRAC Prymera,Caja rural,2024-05-01,suavizado,0.7823912289514237
+CRAC Prymera,Caja rural,2024-06-01,ingenuo,0.3628046761303552
+CRAC Prymera,Caja rural,2024-06-01,arima,0.32976585584221646
+CRAC Prymera,Caja rural,2024-06-01,suavizado,0.3619383640018971
+CRAC Prymera,Caja rural,2024-07-01,ingenuo,0.5483556194530408
+CRAC Prymera,Caja rural,2024-07-01,arima,0.5565546969681021
+CRAC Prymera,Caja rural,2024-07-01,suavizado,0.5471879760385189
+CRAC Prymera,Caja rural,2024-08-01,ingenuo,0.658318455053546
+CRAC Prymera,Caja rural,2024-08-01,arima,0.6532194218484756
+CRAC Prymera,Caja rural,2024-08-01,suavizado,0.657228060201624
+CRAC Prymera,Caja rural,2024-09-01,ingenuo,0.4571144598770651
+CRAC Prymera,Caja rural,2024-09-01,arima,0.4047269515543584
+CRAC Prymera,Caja rural,2024-09-01,suavizado,0.45606776433284146
+CRAC Prymera,Caja rural,2024-10-01,ingenuo,0.5268378447025114
+CRAC Prymera,Caja rural,2024-10-01,arima,0.5122633301394431
+CRAC Prymera,Caja rural,2024-10-01,suavizado,0.5258541590808639
+CRAC Prymera,Caja rural,2024-11-01,ingenuo,0.3306970294015021
+CRAC Prymera,Caja rural,2024-11-01,arima,0.2971772633964059
+CRAC Prymera,Caja rural,2024-11-01,suavizado,0.3298562583513496
+CRAC Prymera,Caja rural,2024-12-01,ingenuo,0.4373618638755679
+CRAC Prymera,Caja rural,2024-12-01,arima,0.43957895071282965
+CRAC Prymera,Caja rural,2024-12-01,suavizado,0.4364858833004425
+CRAC Prymera,Caja rural,2025-01-01,ingenuo,0.3623593258733493
+CRAC Prymera,Caja rural,2025-01-01,arima,0.33941253667372173
+CRAC Prymera,Caja rural,2025-01-01,suavizado,0.3616173281011659
+CRAC Prymera,Caja rural,2025-02-01,ingenuo,0.5461110533538708
+CRAC Prymera,Caja rural,2025-02-01,arima,0.5554287449471135
+CRAC Prymera,Caja rural,2025-02-01,suavizado,0.5453404642686047
+CRAC Prymera,Caja rural,2025-03-01,ingenuo,0.3727740183926575
+CRAC Prymera,Caja rural,2025-03-01,arima,0.3319579757228131
+CRAC Prymera,Caja rural,2025-03-01,suavizado,0.3720415733555553
+CRAC Prymera,Caja rural,2025-04-01,ingenuo,0.24003633840331062
+CRAC Prymera,Caja rural,2025-04-01,arima,0.22344471555194664
+CRAC Prymera,Caja rural,2025-04-01,suavizado,0.23955627370668578
+CRAC Prymera,Caja rural,2025-05-01,ingenuo,0.41790956835236565
+CRAC Prymera,Caja rural,2025-05-01,arima,0.42758006258106374
+CRAC Prymera,Caja rural,2025-05-01,suavizado,0.4173316809313361
+CRAC Prymera,Caja rural,2025-06-01,ingenuo,0.6235958940668379
+CRAC Prymera,Caja rural,2025-06-01,arima,0.625980620100996
+CRAC Prymera,Caja rural,2025-06-01,suavizado,0.6229935193735375
+CRAC Prymera,Caja rural,2025-07-01,ingenuo,0.5017682153051362
+CRAC Prymera,Caja rural,2025-07-01,arima,0.4570029362222458
+CRAC Prymera,Caja rural,2025-07-01,suavizado,0.5011956599574732
+CRAC Prymera,Caja rural,2025-08-01,ingenuo,0.562366357563974
+CRAC Prymera,Caja rural,2025-08-01,arima,0.5458432912530369
+CRAC Prymera,Caja rural,2025-08-01,suavizado,0.561884486021711
+CRAC Prymera,Caja rural,2025-09-01,ingenuo,0.8687102145970237
+CRAC Prymera,Caja rural,2025-09-01,arima,0.884344222349601
+CRAC Prymera,Caja rural,2025-09-01,suavizado,0.8682102346533628
+CRAC Prymera,Caja rural,2025-10-01,ingenuo,0.7981346521029673
+CRAC Prymera,Caja rural,2025-10-01,arima,0.7529378797600069
+CRAC Prymera,Caja rural,2025-10-01,suavizado,0.7976602505866511
+CRAC Prymera,Caja rural,2025-11-01,ingenuo,0.6889114620174963
+CRAC Prymera,Caja rural,2025-11-01,arima,0.6419245715928884
+CRAC Prymera,Caja rural,2025-11-01,suavizado,0.6884611575454525
+CRAC Prymera,Caja rural,2025-12-01,ingenuo,0.5686509351377799
+CRAC Prymera,Caja rural,2025-12-01,arima,0.5258212365305995
+CRAC Prymera,Caja rural,2025-12-01,suavizado,0.568223931592525
+CRAC Prymera,Caja rural,2026-01-01,ingenuo,0.6820823291605832
+CRAC Prymera,Caja rural,2026-01-01,arima,0.6707337657985432
+CRAC Prymera,Caja rural,2026-01-01,suavizado,0.6816822510204421
+CRAC Prymera,Caja rural,2026-02-01,ingenuo,0.5805220541640588
+CRAC Prymera,Caja rural,2026-02-01,arima,0.542637449038922
+CRAC Prymera,Caja rural,2026-02-01,suavizado,0.5801442137024367
+CRAC Prymera,Caja rural,2026-03-01,ingenuo,0.3485674385197681
+CRAC Prymera,Caja rural,2026-03-01,arima,0.2995453413143741
+CRAC Prymera,Caja rural,2026-03-01,suavizado,0.3482091735893409
+CRAC Prymera,Caja rural,2026-04-01,ingenuo,0.2699309616273034
+CRAC Prymera,Caja rural,2026-04-01,arima,0.24842202567191837
+CRAC Prymera,Caja rural,2026-04-01,suavizado,0.2695942563726554
+Financiera Confianza,Financiera,2023-01-01,ingenuo,0.37108556684970484
+Financiera Confianza,Financiera,2023-01-01,arima,0.3880214914719072
+Financiera Confianza,Financiera,2023-01-01,suavizado,0.24714578364917847
+Financiera Confianza,Financiera,2023-02-01,ingenuo,0.29081161143582995
+Financiera Confianza,Financiera,2023-02-01,arima,0.26393588310655886
+Financiera Confianza,Financiera,2023-02-01,suavizado,0.1790494789556547
+Financiera Confianza,Financiera,2023-03-01,ingenuo,0.4125524536043095
+Financiera Confianza,Financiera,2023-03-01,arima,0.41503590719859673
+Financiera Confianza,Financiera,2023-03-01,suavizado,0.32128174945121657
+Financiera Confianza,Financiera,2023-04-01,ingenuo,0.448835536651407
+Financiera Confianza,Financiera,2023-04-01,arima,0.4104855321726131
+Financiera Confianza,Financiera,2023-04-01,suavizado,0.31188734051279415
+Financiera Confianza,Financiera,2023-05-01,ingenuo,0.5300419472455564
+Financiera Confianza,Financiera,2023-05-01,arima,0.5226784003600496
+Financiera Confianza,Financiera,2023-05-01,suavizado,0.474966951448408
+Financiera Confianza,Financiera,2023-06-01,ingenuo,0.7726966271665816
+Financiera Confianza,Financiera,2023-06-01,arima,0.8091151852966855
+Financiera Confianza,Financiera,2023-06-01,suavizado,0.7814660197103409
+Financiera Confianza,Financiera,2023-07-01,ingenuo,0.5728839061708818
+Financiera Confianza,Financiera,2023-07-01,arima,0.534647615985242
+Financiera Confianza,Financiera,2023-07-01,suavizado,0.5982743967837804
+Financiera Confianza,Financiera,2023-08-01,ingenuo,0.7450126174890249
+Financiera Confianza,Financiera,2023-08-01,arima,0.7460177652661969
+Financiera Confianza,Financiera,2023-08-01,suavizado,0.776548776367712
+Financiera Confianza,Financiera,2023-09-01,ingenuo,0.984506058511425
+Financiera Confianza,Financiera,2023-09-01,arima,0.9848930291983997
+Financiera Confianza,Financiera,2023-09-01,suavizado,0.9754899092516558
+Financiera Confianza,Financiera,2023-10-01,ingenuo,1.299993457564085
+Financiera Confianza,Financiera,2023-10-01,arima,1.295368622386646
+Financiera Confianza,Financiera,2023-10-01,suavizado,1.1844721296800838
+Financiera Confianza,Financiera,2023-11-01,ingenuo,2.194009357044873
+Financiera Confianza,Financiera,2023-11-01,arima,2.2785721575473823
+Financiera Confianza,Financiera,2023-11-01,suavizado,2.0548179671414077
+Financiera Confianza,Financiera,2023-12-01,ingenuo,2.816626678951932
+Financiera Confianza,Financiera,2023-12-01,arima,2.8406366029045884
+Financiera Confianza,Financiera,2023-12-01,suavizado,3.1339943426075947
+Financiera Confianza,Financiera,2024-01-01,ingenuo,1.7151422892453843
+Financiera Confianza,Financiera,2024-01-01,arima,1.6330049364350347
+Financiera Confianza,Financiera,2024-01-01,suavizado,1.5289277279328841
+Financiera Confianza,Financiera,2024-02-01,ingenuo,0.5370661836498641
+Financiera Confianza,Financiera,2024-02-01,arima,0.3408055117067927
+Financiera Confianza,Financiera,2024-02-01,suavizado,0.38063284498757294
+Financiera Confianza,Financiera,2024-03-01,ingenuo,0.4153439812654585
+Financiera Confianza,Financiera,2024-03-01,arima,0.40102136997785404
+Financiera Confianza,Financiera,2024-03-01,suavizado,0.4382845069151274
+Financiera Confianza,Financiera,2024-04-01,ingenuo,0.906664780184863
+Financiera Confianza,Financiera,2024-04-01,arima,1.1367294202806768
+Financiera Confianza,Financiera,2024-04-01,suavizado,1.1632989233689581
+Financiera Confianza,Financiera,2024-05-01,ingenuo,0.7479357497047161
+Financiera Confianza,Financiera,2024-05-01,arima,0.6880094379158427
+Financiera Confianza,Financiera,2024-05-01,suavizado,0.9860558450540685
+Financiera Confianza,Financiera,2024-06-01,ingenuo,0.7904691459940351
+Financiera Confianza,Financiera,2024-06-01,arima,0.7956759965675184
+Financiera Confianza,Financiera,2024-06-01,suavizado,0.9436167932085828
+Financiera Confianza,Financiera,2024-07-01,ingenuo,1.302003289782272
+Financiera Confianza,Financiera,2024-07-01,arima,1.333661908916043
+Financiera Confianza,Financiera,2024-07-01,suavizado,1.5006055551750495
+Financiera Confianza,Financiera,2024-08-01,ingenuo,2.0082112373575334
+Financiera Confianza,Financiera,2024-08-01,arima,2.081573433627215
+Financiera Confianza,Financiera,2024-08-01,suavizado,2.236379795216271
+Financiera Confianza,Financiera,2024-09-01,ingenuo,1.578391956810825
+Financiera Confianza,Financiera,2024-09-01,arima,1.493340067711691
+Financiera Confianza,Financiera,2024-09-01,suavizado,1.7627556156868334
+Financiera Confianza,Financiera,2024-10-01,ingenuo,2.0572435176623434
+Financiera Confianza,Financiera,2024-10-01,arima,2.072962534659037
+Financiera Confianza,Financiera,2024-10-01,suavizado,2.261469944926764
+Financiera Confianza,Financiera,2024-11-01,ingenuo,0.8795040153321715
+Financiera Confianza,Financiera,2024-11-01,arima,0.6933259335417489
+Financiera Confianza,Financiera,2024-11-01,suavizado,1.0444672771713164
+Financiera Confianza,Financiera,2024-12-01,ingenuo,0.21284689600847825
+Financiera Confianza,Financiera,2024-12-01,arima,0.4291109427851432
+Financiera Confianza,Financiera,2024-12-01,suavizado,0.21019830415129004
+Financiera Confianza,Financiera,2025-01-01,ingenuo,0.300413947955765
+Financiera Confianza,Financiera,2025-01-01,arima,0.3009533696673741
+Financiera Confianza,Financiera,2025-01-01,suavizado,0.3857464475303652
+Financiera Confianza,Financiera,2025-02-01,ingenuo,0.7701945878665732
+Financiera Confianza,Financiera,2025-02-01,arima,0.8149459806843072
+Financiera Confianza,Financiera,2025-02-01,suavizado,0.8978682832714039
+Financiera Confianza,Financiera,2025-03-01,ingenuo,1.2918105492338883
+Financiera Confianza,Financiera,2025-03-01,arima,1.3319247367144025
+Financiera Confianza,Financiera,2025-03-01,suavizado,1.4362821985879783
+Financiera Confianza,Financiera,2025-04-01,ingenuo,1.1503378573155263
+Financiera Confianza,Financiera,2025-04-01,arima,1.1031413708722635
+Financiera Confianza,Financiera,2025-04-01,suavizado,1.231488930193951
+Financiera Confianza,Financiera,2025-05-01,ingenuo,1.8306529298365461
+Financiera Confianza,Financiera,2025-05-01,arima,1.8465964524237883
+Financiera Confianza,Financiera,2025-05-01,suavizado,1.937441408493631
+Financiera Confianza,Financiera,2025-06-01,ingenuo,2.4743309337771913
+Financiera Confianza,Financiera,2025-06-01,arima,2.4806979915987104
+Financiera Confianza,Financiera,2025-06-01,suavizado,2.591665951744312
+Financiera Confianza,Financiera,2025-07-01,ingenuo,2.072854630362731
+Financiera Confianza,Financiera,2025-07-01,arima,1.9158616757342948
+Financiera Confianza,Financiera,2025-07-01,suavizado,2.149788979731531
+Financiera Confianza,Financiera,2025-08-01,ingenuo,1.21150574036906
+Financiera Confianza,Financiera,2025-08-01,arima,1.0204702191751311
+Financiera Confianza,Financiera,2025-08-01,suavizado,1.2536939468918
+Financiera Confianza,Financiera,2025-09-01,ingenuo,1.478918541937697
+Financiera Confianza,Financiera,2025-09-01,arima,1.4993458131770263
+Financiera Confianza,Financiera,2025-09-01,suavizado,1.52645165532278
+Financiera Confianza,Financiera,2025-10-01,ingenuo,0.8321177849155298
+Financiera Confianza,Financiera,2025-10-01,arima,0.6823051262591514
+Financiera Confianza,Financiera,2025-10-01,suavizado,0.8674842228154119
+Financiera Confianza,Financiera,2025-11-01,ingenuo,0.6746103636597715
+Financiera Confianza,Financiera,2025-11-01,arima,1.0172621296276818
+Financiera Confianza,Financiera,2025-11-01,suavizado,1.418073354984708
+Financiera Confianza,Financiera,2025-12-01,ingenuo,0.667284965429202
+Financiera Confianza,Financiera,2025-12-01,arima,0.6326765355812211
+Financiera Confianza,Financiera,2025-12-01,suavizado,1.0699071465277057
+Financiera Confianza,Financiera,2026-01-01,ingenuo,0.5549604219266722
+Financiera Confianza,Financiera,2026-01-01,arima,0.5066183382742492
+Financiera Confianza,Financiera,2026-01-01,suavizado,0.7704053063774534
+Financiera Confianza,Financiera,2026-02-01,ingenuo,0.42197568091810983
+Financiera Confianza,Financiera,2026-02-01,arima,0.36690044465651095
+Financiera Confianza,Financiera,2026-02-01,suavizado,0.5151503946124875
+Financiera Confianza,Financiera,2026-03-01,ingenuo,0.2596721011608065
+Financiera Confianza,Financiera,2026-03-01,arima,0.23039724908741036
+Financiera Confianza,Financiera,2026-03-01,suavizado,0.24830970443382597
+Financiera Confianza,Financiera,2026-04-01,ingenuo,0.24640609937694333
+Financiera Confianza,Financiera,2026-04-01,arima,0.24798011884852858
+Financiera Confianza,Financiera,2026-04-01,suavizado,0.25510338636325436
+Financiera Proempresa,Financiera,2023-01-01,ingenuo,0.7984338761347729
+Financiera Proempresa,Financiera,2023-01-01,arima,0.610562646606645
+Financiera Proempresa,Financiera,2023-01-01,suavizado,0.4406067706945856
+Financiera Proempresa,Financiera,2023-02-01,ingenuo,1.1883542409947703
+Financiera Proempresa,Financiera,2023-02-01,arima,1.3513184937426705
+Financiera Proempresa,Financiera,2023-02-01,suavizado,1.2859270741630748
+Financiera Proempresa,Financiera,2023-03-01,ingenuo,1.132557147168639
+Financiera Proempresa,Financiera,2023-03-01,arima,0.8763439747822149
+Financiera Proempresa,Financiera,2023-03-01,suavizado,0.7713533177174726
+Financiera Proempresa,Financiera,2023-04-01,ingenuo,0.883644955377358
+Financiera Proempresa,Financiera,2023-04-01,arima,0.47115869393913634
+Financiera Proempresa,Financiera,2023-04-01,suavizado,0.2164473311579762
+Financiera Proempresa,Financiera,2023-05-01,ingenuo,0.42841922851984826
+Financiera Proempresa,Financiera,2023-05-01,arima,0.2644380474619326
+Financiera Proempresa,Financiera,2023-05-01,suavizado,0.5662957930901937
+Financiera Proempresa,Financiera,2023-06-01,ingenuo,0.3153042808066182
+Financiera Proempresa,Financiera,2023-06-01,arima,0.2696301072414317
+Financiera Proempresa,Financiera,2023-06-01,suavizado,0.35060692542492866
+Financiera Proempresa,Financiera,2023-07-01,ingenuo,0.5316484201136232
+Financiera Proempresa,Financiera,2023-07-01,arima,0.7047096856333971
+Financiera Proempresa,Financiera,2023-07-01,suavizado,0.6228189463582984
+Financiera Proempresa,Financiera,2023-08-01,ingenuo,0.5467014043932386
+Financiera Proempresa,Financiera,2023-08-01,arima,0.43634700701089874
+Financiera Proempresa,Financiera,2023-08-01,suavizado,0.41074654733657506
+Financiera Proempresa,Financiera,2023-09-01,ingenuo,0.4366328026729874
+Financiera Proempresa,Financiera,2023-09-01,arima,0.3041511368892917
+Financiera Proempresa,Financiera,2023-09-01,suavizado,0.24994714862360734
+Financiera Proempresa,Financiera,2023-10-01,ingenuo,0.2863781034656103
+Financiera Proempresa,Financiera,2023-10-01,arima,0.3640619601965624
+Financiera Proempresa,Financiera,2023-10-01,suavizado,0.6726716572358843
+Financiera Proempresa,Financiera,2023-11-01,ingenuo,0.2961101882243152
+Financiera Proempresa,Financiera,2023-11-01,arima,0.2977534855264186
+Financiera Proempresa,Financiera,2023-11-01,suavizado,0.27180693451587956
+Financiera Proempresa,Financiera,2023-12-01,ingenuo,0.727443142988653
+Financiera Proempresa,Financiera,2023-12-01,arima,1.2036589249851921
+Financiera Proempresa,Financiera,2023-12-01,suavizado,1.4004684107714374
+Financiera Proempresa,Financiera,2024-01-01,ingenuo,0.48509559824157095
+Financiera Proempresa,Financiera,2024-01-01,arima,0.25932110233351074
+Financiera Proempresa,Financiera,2024-01-01,suavizado,0.3022747606114109
+Financiera Proempresa,Financiera,2024-02-01,ingenuo,0.22808000595858768
+Financiera Proempresa,Financiera,2024-02-01,arima,0.1935472207553325
+Financiera Proempresa,Financiera,2024-02-01,suavizado,0.418449178014163
+Financiera Proempresa,Financiera,2024-03-01,ingenuo,0.1950378867132656
+Financiera Proempresa,Financiera,2024-03-01,arima,0.39306575046729425
+Financiera Proempresa,Financiera,2024-03-01,suavizado,0.6863098730203342
+Financiera Proempresa,Financiera,2024-04-01,ingenuo,0.1341529100530051
+Financiera Proempresa,Financiera,2024-04-01,arima,0.1761600161166695
+Financiera Proempresa,Financiera,2024-04-01,suavizado,0.1339316654342723
+Financiera Proempresa,Financiera,2024-05-01,ingenuo,0.34889428115448035
+Financiera Proempresa,Financiera,2024-05-01,arima,0.6431561468646377
+Financiera Proempresa,Financiera,2024-05-01,suavizado,0.8037799267483381
+Financiera Proempresa,Financiera,2024-06-01,ingenuo,0.463156803268092
+Financiera Proempresa,Financiera,2024-06-01,arima,0.6708004467650795
+Financiera Proempresa,Financiera,2024-06-01,suavizado,0.6814627187446399
+Financiera Proempresa,Financiera,2024-07-01,ingenuo,0.7848105016014539
+Financiera Proempresa,Financiera,2024-07-01,arima,0.810858919374955
+Financiera Proempresa,Financiera,2024-07-01,suavizado,0.9163777150201318
+Financiera Proempresa,Financiera,2024-08-01,ingenuo,1.103578862876191
+Financiera Proempresa,Financiera,2024-08-01,arima,1.2391424858590472
+Financiera Proempresa,Financiera,2024-08-01,suavizado,1.3615033192139077
+Financiera Proempresa,Financiera,2024-09-01,ingenuo,0.9496014511959787
+Financiera Proempresa,Financiera,2024-09-01,arima,0.7740761326833686
+Financiera Proempresa,Financiera,2024-09-01,suavizado,0.7164916072178391
+Financiera Proempresa,Financiera,2024-10-01,ingenuo,1.0168408765934238
+Financiera Proempresa,Financiera,2024-10-01,arima,1.0269290944498073
+Financiera Proempresa,Financiera,2024-10-01,suavizado,0.9397679706119056
+Financiera Proempresa,Financiera,2024-11-01,ingenuo,0.8773315894984673
+Financiera Proempresa,Financiera,2024-11-01,arima,0.7910260528814789
+Financiera Proempresa,Financiera,2024-11-01,suavizado,0.8063135830096174
+Financiera Proempresa,Financiera,2024-12-01,ingenuo,1.53100323422852
+Financiera Proempresa,Financiera,2024-12-01,arima,2.973960907382645
+Financiera Proempresa,Financiera,2024-12-01,suavizado,3.8132407722484163
+Financiera Proempresa,Financiera,2025-01-01,ingenuo,1.621031345787894
+Financiera Proempresa,Financiera,2025-01-01,arima,1.454807962186946
+Financiera Proempresa,Financiera,2025-01-01,suavizado,2.1344068236914975
+Financiera Proempresa,Financiera,2025-02-01,ingenuo,1.0718517381222192
+Financiera Proempresa,Financiera,2025-02-01,arima,0.6842912202020704
+Financiera Proempresa,Financiera,2025-02-01,suavizado,0.5927508662813091
+Financiera Proempresa,Financiera,2025-03-01,ingenuo,1.3527787367359407
+Financiera Proempresa,Financiera,2025-03-01,arima,1.347945495941129
+Financiera Proempresa,Financiera,2025-03-01,suavizado,1.120233337924188
+Financiera Proempresa,Financiera,2025-04-01,ingenuo,1.0028522919730278
+Financiera Proempresa,Financiera,2025-04-01,arima,0.6734293828455883
+Financiera Proempresa,Financiera,2025-04-01,suavizado,0.3802265866054704
+Financiera Proempresa,Financiera,2025-05-01,ingenuo,0.6262793644576563
+Financiera Proempresa,Financiera,2025-05-01,arima,0.33587202289441215
+Financiera Proempresa,Financiera,2025-05-01,suavizado,0.27012286419766607
+Financiera Proempresa,Financiera,2025-06-01,ingenuo,0.19824194493683844
+Financiera Proempresa,Financiera,2025-06-01,arima,0.6939074516771283
+Financiera Proempresa,Financiera,2025-06-01,suavizado,1.2829100096651367
+Financiera Proempresa,Financiera,2025-07-01,ingenuo,0.25539100980337565
+Financiera Proempresa,Financiera,2025-07-01,arima,0.5049528235401501
+Financiera Proempresa,Financiera,2025-07-01,suavizado,0.18695833058165454
+Financiera Proempresa,Financiera,2025-08-01,ingenuo,0.11224894864051323
+Financiera Proempresa,Financiera,2025-08-01,arima,0.09458412380656345
+Financiera Proempresa,Financiera,2025-08-01,suavizado,0.15115576354713559
+Financiera Proempresa,Financiera,2025-09-01,ingenuo,0.13069941461549414
+Financiera Proempresa,Financiera,2025-09-01,arima,0.21092977525299084
+Financiera Proempresa,Financiera,2025-09-01,suavizado,0.34452489953758797
+Financiera Proempresa,Financiera,2025-10-01,ingenuo,0.24656918030449373
+Financiera Proempresa,Financiera,2025-10-01,arima,0.2886813989487121
+Financiera Proempresa,Financiera,2025-10-01,suavizado,0.4198195821653273
+Financiera Proempresa,Financiera,2025-11-01,ingenuo,0.28750931437655086
+Financiera Proempresa,Financiera,2025-11-01,arima,0.21444659757170234
+Financiera Proempresa,Financiera,2025-11-01,suavizado,0.24607426000800192
+Financiera Proempresa,Financiera,2025-12-01,ingenuo,0.47339012645921663
+Financiera Proempresa,Financiera,2025-12-01,arima,0.4491800476731864
+Financiera Proempresa,Financiera,2025-12-01,suavizado,0.41905110657281447
+Financiera Proempresa,Financiera,2026-01-01,ingenuo,0.7763168858921347
+Financiera Proempresa,Financiera,2026-01-01,arima,0.7492938306996274
+Financiera Proempresa,Financiera,2026-01-01,suavizado,0.7012787410303535
+Financiera Proempresa,Financiera,2026-02-01,ingenuo,1.2390415809461464
+Financiera Proempresa,Financiera,2026-02-01,arima,1.2470385584860926
+Financiera Proempresa,Financiera,2026-02-01,suavizado,1.206860128424992
+Financiera Proempresa,Financiera,2026-03-01,ingenuo,1.8000707193705485
+Financiera Proempresa,Financiera,2026-03-01,arima,1.8220842968835
+Financiera Proempresa,Financiera,2026-03-01,suavizado,1.8179284866120768
+Financiera Proempresa,Financiera,2026-04-01,ingenuo,2.1508999669858877
+Financiera Proempresa,Financiera,2026-04-01,arima,2.0521528799855746
+Financiera Proempresa,Financiera,2026-04-01,suavizado,2.0041576210213603
+Financiera Qapaq,Financiera,2023-01-01,ingenuo,0.9495381590617095
+Financiera Qapaq,Financiera,2023-01-01,arima,0.9227595486057508
+Financiera Qapaq,Financiera,2023-01-01,suavizado,0.957169081540579
+Financiera Qapaq,Financiera,2023-02-01,ingenuo,1.5543276439317506
+Financiera Qapaq,Financiera,2023-02-01,arima,1.594792303316086
+Financiera Qapaq,Financiera,2023-02-01,suavizado,1.6382120428859495
+Financiera Qapaq,Financiera,2023-03-01,ingenuo,2.662454690922716
+Financiera Qapaq,Financiera,2023-03-01,arima,2.804091158016473
+Financiera Qapaq,Financiera,2023-03-01,suavizado,2.8055888327037426
+Financiera Qapaq,Financiera,2023-04-01,ingenuo,3.369926510602768
+Financiera Qapaq,Financiera,2023-04-01,arima,3.344155480518071
+Financiera Qapaq,Financiera,2023-04-01,suavizado,3.5057665310715804
+Financiera Qapaq,Financiera,2023-05-01,ingenuo,3.0232694683725683
+Financiera Qapaq,Financiera,2023-05-01,arima,2.819977633729374
+Financiera Qapaq,Financiera,2023-05-01,suavizado,3.1191495934956754
+Financiera Qapaq,Financiera,2023-06-01,ingenuo,2.731597043532394
+Financiera Qapaq,Financiera,2023-06-01,arima,2.5804615858106845
+Financiera Qapaq,Financiera,2023-06-01,suavizado,2.7997890427171783
+Financiera Qapaq,Financiera,2023-07-01,ingenuo,1.2490509578257694
+Financiera Qapaq,Financiera,2023-07-01,arima,0.8620315998600084
+Financiera Qapaq,Financiera,2023-07-01,suavizado,1.2565300642446207
+Financiera Qapaq,Financiera,2023-08-01,ingenuo,0.524308197859348
+Financiera Qapaq,Financiera,2023-08-01,arima,0.4351068111078528
+Financiera Qapaq,Financiera,2023-08-01,suavizado,0.5195832319649742
+Financiera Qapaq,Financiera,2023-09-01,ingenuo,0.6429346006099449
+Financiera Qapaq,Financiera,2023-09-01,arima,0.6608944130581577
+Financiera Qapaq,Financiera,2023-09-01,suavizado,0.6357023354549444
+Financiera Qapaq,Financiera,2023-10-01,ingenuo,1.102537388383733
+Financiera Qapaq,Financiera,2023-10-01,arima,1.1014908569218658
+Financiera Qapaq,Financiera,2023-10-01,suavizado,1.0797935675086272
+Financiera Qapaq,Financiera,2023-11-01,ingenuo,1.6585999334675947
+Financiera Qapaq,Financiera,2023-11-01,arima,1.6847888152165476
+Financiera Qapaq,Financiera,2023-11-01,suavizado,1.627014401967977
+Financiera Qapaq,Financiera,2023-12-01,ingenuo,2.737330256839273
+Financiera Qapaq,Financiera,2023-12-01,arima,2.925447637912145
+Financiera Qapaq,Financiera,2023-12-01,suavizado,2.718839325264099
+Financiera Qapaq,Financiera,2024-01-01,ingenuo,3.6344346924817095
+Financiera Qapaq,Financiera,2024-01-01,arima,3.6399553082102365
+Financiera Qapaq,Financiera,2024-01-01,suavizado,3.614938969163068
+Financiera Qapaq,Financiera,2024-02-01,ingenuo,3.05944750771912
+Financiera Qapaq,Financiera,2024-02-01,arima,2.70148702019911
+Financiera Qapaq,Financiera,2024-02-01,suavizado,2.9980825968389304
+Financiera Qapaq,Financiera,2024-03-01,ingenuo,2.558560805250497
+Financiera Qapaq,Financiera,2024-03-01,arima,2.2584683587826686
+Financiera Qapaq,Financiera,2024-03-01,suavizado,2.46574031446551
+Financiera Qapaq,Financiera,2024-04-01,ingenuo,1.405178358672117
+Financiera Qapaq,Financiera,2024-04-01,arima,0.9687569305887456
+Financiera Qapaq,Financiera,2024-04-01,suavizado,1.2706715251263583
+Financiera Qapaq,Financiera,2024-05-01,ingenuo,1.0862802795760225
+Financiera Qapaq,Financiera,2024-05-01,arima,0.9825227609685351
+Financiera Qapaq,Financiera,2024-05-01,suavizado,0.9901114765547682
+Financiera Qapaq,Financiera,2024-06-01,ingenuo,0.5573773355245963
+Financiera Qapaq,Financiera,2024-06-01,arima,0.6073581916770973
+Financiera Qapaq,Financiera,2024-06-01,suavizado,0.6308444558176314
+Financiera Qapaq,Financiera,2024-07-01,ingenuo,0.7733645106878745
+Financiera Qapaq,Financiera,2024-07-01,arima,0.7989836013200685
+Financiera Qapaq,Financiera,2024-07-01,suavizado,0.8987269992866599
+Financiera Qapaq,Financiera,2024-08-01,ingenuo,1.2622940128998286
+Financiera Qapaq,Financiera,2024-08-01,arima,1.3906919504871462
+Financiera Qapaq,Financiera,2024-08-01,suavizado,1.4473235557087785
+Financiera Qapaq,Financiera,2024-09-01,ingenuo,1.3415179908203003
+Financiera Qapaq,Financiera,2024-09-01,arima,1.2625955123344796
+Financiera Qapaq,Financiera,2024-09-01,suavizado,1.5171794554982876
+Financiera Qapaq,Financiera,2024-10-01,ingenuo,1.309565484305314
+Financiera Qapaq,Financiera,2024-10-01,arima,1.1956903841378947
+Financiera Qapaq,Financiera,2024-10-01,suavizado,1.473162064018086
+Financiera Qapaq,Financiera,2024-11-01,ingenuo,0.5869762450975697
+Financiera Qapaq,Financiera,2024-11-01,arima,0.4015595450085761
+Financiera Qapaq,Financiera,2024-11-01,suavizado,0.7226141976442874
+Financiera Qapaq,Financiera,2024-12-01,ingenuo,0.6710731313386852
+Financiera Qapaq,Financiera,2024-12-01,arima,0.6308254428101785
+Financiera Qapaq,Financiera,2024-12-01,suavizado,0.7607736998635524
+Financiera Qapaq,Financiera,2025-01-01,ingenuo,1.0284541155809357
+Financiera Qapaq,Financiera,2025-01-01,arima,1.065445366171813
+Financiera Qapaq,Financiera,2025-01-01,suavizado,1.1444543107402587
+Financiera Qapaq,Financiera,2025-02-01,ingenuo,1.529871734665022
+Financiera Qapaq,Financiera,2025-02-01,arima,1.5426848916443954
+Financiera Qapaq,Financiera,2025-02-01,suavizado,1.6576035876176247
+Financiera Qapaq,Financiera,2025-03-01,ingenuo,1.5565549925773512
+Financiera Qapaq,Financiera,2025-03-01,arima,1.3792095085077714
+Financiera Qapaq,Financiera,2025-03-01,suavizado,1.6690098276760166
+Financiera Qapaq,Financiera,2025-04-01,ingenuo,1.853456392877842
+Financiera Qapaq,Financiera,2025-04-01,arima,1.7453396237181484
+Financiera Qapaq,Financiera,2025-04-01,suavizado,1.9563782226381434
+Financiera Qapaq,Financiera,2025-05-01,ingenuo,2.1241938316083258
+Financiera Qapaq,Financiera,2025-05-01,arima,1.9988489979870918
+Financiera Qapaq,Financiera,2025-05-01,suavizado,2.21663030674549
+Financiera Qapaq,Financiera,2025-06-01,ingenuo,2.2321646327346447
+Financiera Qapaq,Financiera,2025-06-01,arima,2.0665801507754176
+Financiera Qapaq,Financiera,2025-06-01,suavizado,2.3099899789894347
+Financiera Qapaq,Financiera,2025-07-01,ingenuo,2.8723786213686515
+Financiera Qapaq,Financiera,2025-07-01,arima,2.84574094722014
+Financiera Qapaq,Financiera,2025-07-01,suavizado,2.9473981444282287
+Financiera Qapaq,Financiera,2025-08-01,ingenuo,2.5755593849275282
+Financiera Qapaq,Financiera,2025-08-01,arima,2.247060047925329
+Financiera Qapaq,Financiera,2025-08-01,suavizado,2.626976626308793
+Financiera Qapaq,Financiera,2025-09-01,ingenuo,2.093187548741831
+Financiera Qapaq,Financiera,2025-09-01,arima,1.7111550402843616
+Financiera Qapaq,Financiera,2025-09-01,suavizado,2.119215344180208
+Financiera Qapaq,Financiera,2025-10-01,ingenuo,1.903035306866986
+Financiera Qapaq,Financiera,2025-10-01,arima,1.6591803603751838
+Financiera Qapaq,Financiera,2025-10-01,suavizado,1.9119354516990679
+Financiera Qapaq,Financiera,2025-11-01,ingenuo,1.8090789022422793
+Financiera Qapaq,Financiera,2025-11-01,arima,1.6191207634520899
+Financiera Qapaq,Financiera,2025-11-01,suavizado,1.8107832110056996
+Financiera Qapaq,Financiera,2025-12-01,ingenuo,1.4355418843557208
+Financiera Qapaq,Financiera,2025-12-01,arima,1.1820329405217178
+Financiera Qapaq,Financiera,2025-12-01,suavizado,1.4195887059942927
+Financiera Qapaq,Financiera,2026-01-01,ingenuo,1.2408236344235763
+Financiera Qapaq,Financiera,2026-01-01,arima,1.0931080108963218
+Financiera Qapaq,Financiera,2026-01-01,suavizado,1.2405612495971676
+Financiera Qapaq,Financiera,2026-02-01,ingenuo,0.6299171413042731
+Financiera Qapaq,Financiera,2026-02-01,arima,0.358514804476354
+Financiera Qapaq,Financiera,2026-02-01,suavizado,0.5908489344816906
+Financiera Qapaq,Financiera,2026-03-01,ingenuo,0.09204332082675319
+Financiera Qapaq,Financiera,2026-03-01,arima,0.18656385123827116
+Financiera Qapaq,Financiera,2026-03-01,suavizado,0.08559752604242037
+Financiera Qapaq,Financiera,2026-04-01,ingenuo,0.1091927337719949
+Financiera Qapaq,Financiera,2026-04-01,arima,0.11046646555296465
+Financiera Qapaq,Financiera,2026-04-01,suavizado,0.11334774165338872
+Mitsui Auto Finance,Financiera,2023-01-01,ingenuo,0.08471861490284678
+Mitsui Auto Finance,Financiera,2023-01-01,arima,0.08194650795447773
+Mitsui Auto Finance,Financiera,2023-01-01,suavizado,0.27695978542121374
+Mitsui Auto Finance,Financiera,2023-02-01,ingenuo,0.11446961940985023
+Mitsui Auto Finance,Financiera,2023-02-01,arima,0.1238758899188858
+Mitsui Auto Finance,Financiera,2023-02-01,suavizado,0.25267834290414165
+Mitsui Auto Finance,Financiera,2023-03-01,ingenuo,0.24946759156447826
+Mitsui Auto Finance,Financiera,2023-03-01,arima,0.3288799022126625
+Mitsui Auto Finance,Financiera,2023-03-01,suavizado,0.4811903204196823
+Mitsui Auto Finance,Financiera,2023-04-01,ingenuo,0.24931419698514037
+Mitsui Auto Finance,Financiera,2023-04-01,arima,0.21448914578863176
+Mitsui Auto Finance,Financiera,2023-04-01,suavizado,0.46183244482831753
+Mitsui Auto Finance,Financiera,2023-05-01,ingenuo,0.27483875435454896
+Mitsui Auto Finance,Financiera,2023-05-01,arima,0.24960643709961308
+Mitsui Auto Finance,Financiera,2023-05-01,suavizado,0.47185743497749105
+Mitsui Auto Finance,Financiera,2023-06-01,ingenuo,0.3412727848857715
+Mitsui Auto Finance,Financiera,2023-06-01,arima,0.3360426865085964
+Mitsui Auto Finance,Financiera,2023-06-01,suavizado,0.5285141149749027
+Mitsui Auto Finance,Financiera,2023-07-01,ingenuo,0.34319686170614333
+Mitsui Auto Finance,Financiera,2023-07-01,arima,0.30206475426674667
+Mitsui Auto Finance,Financiera,2023-07-01,suavizado,0.5152097931496972
+Mitsui Auto Finance,Financiera,2023-08-01,ingenuo,0.3564745297013368
+Mitsui Auto Finance,Financiera,2023-08-01,arima,0.32109374638892224
+Mitsui Auto Finance,Financiera,2023-08-01,suavizado,0.49836994371416826
+Mitsui Auto Finance,Financiera,2023-09-01,ingenuo,0.6362700302474668
+Mitsui Auto Finance,Financiera,2023-09-01,arima,0.6619811426231909
+Mitsui Auto Finance,Financiera,2023-09-01,suavizado,0.7909245241228517
+Mitsui Auto Finance,Financiera,2023-10-01,ingenuo,0.48563737298696646
+Mitsui Auto Finance,Financiera,2023-10-01,arima,0.40593071518992013
+Mitsui Auto Finance,Financiera,2023-10-01,suavizado,0.6197587410112453
+Mitsui Auto Finance,Financiera,2023-11-01,ingenuo,0.6178609395482546
+Mitsui Auto Finance,Financiera,2023-11-01,arima,0.5869597451344507
+Mitsui Auto Finance,Financiera,2023-11-01,suavizado,0.7297940573943723
+Mitsui Auto Finance,Financiera,2023-12-01,ingenuo,0.9190563026685816
+Mitsui Auto Finance,Financiera,2023-12-01,arima,0.9559190395073206
+Mitsui Auto Finance,Financiera,2023-12-01,suavizado,1.0422406818808827
+Mitsui Auto Finance,Financiera,2024-01-01,ingenuo,0.7737558681371194
+Mitsui Auto Finance,Financiera,2024-01-01,arima,0.6646255439233438
+Mitsui Auto Finance,Financiera,2024-01-01,suavizado,0.8820401896985244
+Mitsui Auto Finance,Financiera,2024-02-01,ingenuo,0.7212608165248509
+Mitsui Auto Finance,Financiera,2024-02-01,arima,0.663771594804762
+Mitsui Auto Finance,Financiera,2024-02-01,suavizado,0.8208865262302826
+Mitsui Auto Finance,Financiera,2024-03-01,ingenuo,0.1560713273976404
+Mitsui Auto Finance,Financiera,2024-03-01,arima,0.18810074360322546
+Mitsui Auto Finance,Financiera,2024-03-01,suavizado,0.2231025784341704
+Mitsui Auto Finance,Financiera,2024-04-01,ingenuo,0.2873378324004701
+Mitsui Auto Finance,Financiera,2024-04-01,arima,0.3295151011891959
+Mitsui Auto Finance,Financiera,2024-04-01,suavizado,0.2480632095737317
+Mitsui Auto Finance,Financiera,2024-05-01,ingenuo,0.30513046124881615
+Mitsui Auto Finance,Financiera,2024-05-01,arima,0.4453817842631997
+Mitsui Auto Finance,Financiera,2024-05-01,suavizado,0.2417005637199369
+Mitsui Auto Finance,Financiera,2024-06-01,ingenuo,0.39507812038219764
+Mitsui Auto Finance,Financiera,2024-06-01,arima,0.4112725149236945
+Mitsui Auto Finance,Financiera,2024-06-01,suavizado,0.6927046663534027
+Mitsui Auto Finance,Financiera,2024-07-01,ingenuo,0.21234307072375072
+Mitsui Auto Finance,Financiera,2024-07-01,arima,0.14535760825588792
+Mitsui Auto Finance,Financiera,2024-07-01,suavizado,0.1490194421322363
+Mitsui Auto Finance,Financiera,2024-08-01,ingenuo,0.1604779322322535
+Mitsui Auto Finance,Financiera,2024-08-01,arima,0.1727240523607622
+Mitsui Auto Finance,Financiera,2024-08-01,suavizado,0.19172212181862416
+Mitsui Auto Finance,Financiera,2024-09-01,ingenuo,0.22144610416066493
+Mitsui Auto Finance,Financiera,2024-09-01,arima,0.2239903385625309
+Mitsui Auto Finance,Financiera,2024-09-01,suavizado,0.2512906051833707
+Mitsui Auto Finance,Financiera,2024-10-01,ingenuo,0.40846485861055787
+Mitsui Auto Finance,Financiera,2024-10-01,arima,0.5014425100678581
+Mitsui Auto Finance,Financiera,2024-10-01,suavizado,0.49368074075874296
+Mitsui Auto Finance,Financiera,2024-11-01,ingenuo,0.5103302446180767
+Mitsui Auto Finance,Financiera,2024-11-01,arima,0.5129416052686012
+Mitsui Auto Finance,Financiera,2024-11-01,suavizado,0.5773664266331803
+Mitsui Auto Finance,Financiera,2024-12-01,ingenuo,0.2846652862763703
+Mitsui Auto Finance,Financiera,2024-12-01,arima,0.20770662295186618
+Mitsui Auto Finance,Financiera,2024-12-01,suavizado,0.3424159256959289
+Mitsui Auto Finance,Financiera,2025-01-01,ingenuo,0.27403246472243303
+Mitsui Auto Finance,Financiera,2025-01-01,arima,0.2580357914388725
+Mitsui Auto Finance,Financiera,2025-01-01,suavizado,0.32907672964861706
+Mitsui Auto Finance,Financiera,2025-02-01,ingenuo,0.13364967938222647
+Mitsui Auto Finance,Financiera,2025-02-01,arima,0.22934887663997947
+Mitsui Auto Finance,Financiera,2025-02-01,suavizado,0.09894133592420247
+Mitsui Auto Finance,Financiera,2025-03-01,ingenuo,0.22772646264144733
+Mitsui Auto Finance,Financiera,2025-03-01,arima,0.23715103157619133
+Mitsui Auto Finance,Financiera,2025-03-01,suavizado,0.1824435074237445
+Mitsui Auto Finance,Financiera,2025-04-01,ingenuo,0.30417217811149816
+Mitsui Auto Finance,Financiera,2025-04-01,arima,0.301521607469122
+Mitsui Auto Finance,Financiera,2025-04-01,suavizado,0.25845912233802154
+Mitsui Auto Finance,Financiera,2025-05-01,ingenuo,0.31105962106362783
+Mitsui Auto Finance,Financiera,2025-05-01,arima,0.2875905709344651
+Mitsui Auto Finance,Financiera,2025-05-01,suavizado,0.2664455138784261
+Mitsui Auto Finance,Financiera,2025-06-01,ingenuo,0.20524588801032526
+Mitsui Auto Finance,Financiera,2025-06-01,arima,0.1557009162149526
+Mitsui Auto Finance,Financiera,2025-06-01,suavizado,0.1650793129128186
+Mitsui Auto Finance,Financiera,2025-07-01,ingenuo,0.4107525711998437
+Mitsui Auto Finance,Financiera,2025-07-01,arima,0.45725696341051236
+Mitsui Auto Finance,Financiera,2025-07-01,suavizado,0.368846620551345
+Mitsui Auto Finance,Financiera,2025-08-01,ingenuo,0.22098472010954526
+Mitsui Auto Finance,Financiera,2025-08-01,arima,0.14539714734243572
+Mitsui Auto Finance,Financiera,2025-08-01,suavizado,0.1788200225382924
+Mitsui Auto Finance,Financiera,2025-09-01,ingenuo,0.12986937568599943
+Mitsui Auto Finance,Financiera,2025-09-01,arima,0.09304266904447352
+Mitsui Auto Finance,Financiera,2025-09-01,suavizado,0.08827234034527365
+Mitsui Auto Finance,Financiera,2025-10-01,ingenuo,0.15926482627972063
+Mitsui Auto Finance,Financiera,2025-10-01,arima,0.151858539466993
+Mitsui Auto Finance,Financiera,2025-10-01,suavizado,0.11898827377738537
+Mitsui Auto Finance,Financiera,2025-11-01,ingenuo,0.15714754085896873
+Mitsui Auto Finance,Financiera,2025-11-01,arima,0.14775395045525
+Mitsui Auto Finance,Financiera,2025-11-01,suavizado,0.1181009408499946
+Mitsui Auto Finance,Financiera,2025-12-01,ingenuo,0.14975915577302365
+Mitsui Auto Finance,Financiera,2025-12-01,arima,0.14197829189078762
+Mitsui Auto Finance,Financiera,2025-12-01,suavizado,0.11193795873911183
+Mitsui Auto Finance,Financiera,2026-01-01,ingenuo,0.1145466228550595
+Mitsui Auto Finance,Financiera,2026-01-01,arima,0.1868625975493378
+Mitsui Auto Finance,Financiera,2026-01-01,suavizado,0.2518025143271716
+Mitsui Auto Finance,Financiera,2026-02-01,ingenuo,0.09006072523709922
+Mitsui Auto Finance,Financiera,2026-02-01,arima,0.14861956832192083
+Mitsui Auto Finance,Financiera,2026-02-01,suavizado,0.05469997283940783
+Mitsui Auto Finance,Financiera,2026-03-01,ingenuo,0.10188894956793886
+Mitsui Auto Finance,Financiera,2026-03-01,arima,0.09183067722661183
+Mitsui Auto Finance,Financiera,2026-03-01,suavizado,0.08339714042326592
+Mitsui Auto Finance,Financiera,2026-04-01,ingenuo,0.17242419843963175
+Mitsui Auto Finance,Financiera,2026-04-01,arima,0.18686326813479148
+Mitsui Auto Finance,Financiera,2026-04-01,suavizado,0.17468189170974524

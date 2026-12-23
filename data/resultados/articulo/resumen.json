@@ -1,0 +1,14 @@
+{
+  "principal": {
+    "entidades": 20,
+    "meses": 106,
+    "desde": "2018-01-01",
+    "hasta": "2026-10-01"
+  },
+  "con_salidas": {
+    "entidades": 32,
+    "meses": 106,
+    "desde": "2018-01-01",
+    "hasta": "2026-10-01"
+  }
+}
