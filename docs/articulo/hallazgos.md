@@ -29,7 +29,7 @@ Panel con efectos fijos de entidad y de mes, variaciones a 12 meses, errores agr
 
 ## Para la discusión
 
-1. El mensaje central cambia respecto al plan: la normalización no es "volver tras la pandemia", sino un segundo ciclo de deterioro en 2024 asociado a la tasa de interés.
+1. **Mensaje central (aprobado por Ricardo el 23/12/2026):** "el golpe fue 2024". La normalización no es "volver tras la pandemia", sino un segundo ciclo de deterioro en 2024 asociado a la tasa de interés.
 2. La sensibilidad con las 32 entidades está en los archivos `*_con_salidas.csv`; falta resumirla.
 
 ## Notas de datos
